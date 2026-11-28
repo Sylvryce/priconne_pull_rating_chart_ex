@@ -4,7 +4,7 @@
     "user_name": "GasClone",
     "user_comment": "May　the　void　guide　you",
     "team_level": 397,
-    "user_stamina": 35,
+    "user_stamina": 48,
     "max_stamina": 455,
     "team_exp": 1467558,
     "favorite_unit_id": 131201,
@@ -14,15 +14,15 @@
       "emblem_id": 10201874,
       "ex_value": 0
     },
-    "stamina_full_recovery_time": 1795943431
+    "stamina_full_recovery_time": 1796033318
   },
   "user_jewel": {
-    "jewel": 307,
+    "jewel": 257,
     "free_jewel": 2075,
-    "paid_jewel": 307
+    "paid_jewel": 257
   },
   "user_gold": {
-    "gold_id_free": 408128214,
+    "gold_id_free": 378562009,
     "gold_id_pay": 0
   },
   "user_gold_bank_info": {
@@ -2488,9 +2488,9 @@
         {
           "id": 130211,
           "is_slot": 1,
-          "enhancement_level": 30,
-          "enhancement_pt": 490,
-          "rank": 1,
+          "enhancement_level": 370,
+          "enhancement_pt": 72740,
+          "rank": 30,
           "is_specialized": 0
         }
       ],
@@ -4493,35 +4493,35 @@
       "id": 104001,
       "unit_rarity": 6,
       "battle_rarity": 0,
-      "unit_level": 397,
+      "unit_level": 407,
       "promotion_level": 42,
       "connect_rank": 6,
       "connect_rank_limit": 6,
-      "exceed_stage": 0,
-      "unit_exp": 36707130,
+      "exceed_stage": 1,
+      "unit_exp": 38932150,
       "union_burst": [
         {
           "skill_id": 1040011,
-          "skill_level": 397,
+          "skill_level": 407,
           "is_revolution_skill": false
         }
       ],
       "main_skill": [
         {
           "skill_id": 1040022,
-          "skill_level": 397,
+          "skill_level": 407,
           "is_revolution_skill": true
         },
         {
           "skill_id": 1040003,
-          "skill_level": 397,
+          "skill_level": 407,
           "is_revolution_skill": false
         }
       ],
       "ex_skill": [
         {
           "skill_id": 1040511,
-          "skill_level": 397,
+          "skill_level": 407,
           "is_revolution_skill": false
         }
       ],
@@ -33083,16 +33083,42 @@
         {
           "id": 133531,
           "is_slot": 1,
-          "enhancement_level": 70,
-          "enhancement_pt": 2740,
-          "rank": 3,
+          "enhancement_level": 110,
+          "enhancement_pt": 8240,
+          "rank": 5,
           "is_specialized": 0
         }
       ],
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 22141
+          "serial_id": 21711,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 2,
+              "step": 5,
+              "is_lock": 0
+            },
+            {
+              "slot_number": 3,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 2,
@@ -37349,6 +37375,101 @@
         "slot_2": 0,
         "slot_3": 0
       },
+      "skin_data": {
+        "icon_skin_id": 0,
+        "sd_skin_id": 0,
+        "still_skin_id": 0,
+        "motion_id": 0
+      },
+      "favorite_flag": 0
+    },
+    {
+      "id": 141301,
+      "unit_rarity": 3,
+      "battle_rarity": 0,
+      "unit_level": 1,
+      "promotion_level": 1,
+      "connect_rank": 0,
+      "connect_rank_limit": 3,
+      "exceed_stage": 0,
+      "unit_exp": 0,
+      "union_burst": [
+        {
+          "skill_id": 1413001,
+          "skill_level": 1,
+          "is_revolution_skill": false
+        }
+      ],
+      "main_skill": [],
+      "ex_skill": [],
+      "free_skill": [],
+      "equip_slot": [
+        {
+          "id": 101101,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101101,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101281,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101431,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101551,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101551,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        }
+      ],
+      "unique_equip_slot": [],
+      "ex_equip_slot": [
+        {
+          "slot": 1,
+          "serial_id": 0
+        },
+        {
+          "slot": 2,
+          "serial_id": 0
+        },
+        {
+          "slot": 3,
+          "serial_id": 0
+        }
+      ],
+      "cb_ex_equip_slot": [
+        {
+          "slot": 1,
+          "serial_id": 0
+        },
+        {
+          "slot": 2,
+          "serial_id": 0
+        },
+        {
+          "slot": 3,
+          "serial_id": 0
+        }
+      ],
       "skin_data": {
         "icon_skin_id": 0,
         "sd_skin_id": 0,
@@ -41791,6 +41912,11 @@
       "love_level": 8
     },
     {
+      "chara_id": 1413,
+      "chara_love": 0,
+      "love_level": 1
+    },
+    {
       "chara_id": 1801,
       "chara_love": 4200,
       "love_level": 8
@@ -41840,27 +41966,27 @@
     {
       "type": 2,
       "id": 20001,
-      "stock": 484
+      "stock": 572
     },
     {
       "type": 2,
       "id": 20002,
-      "stock": 975
+      "stock": 1291
     },
     {
       "type": 2,
       "id": 20003,
-      "stock": 212
+      "stock": 267
     },
     {
       "type": 2,
       "id": 20004,
-      "stock": 266406
+      "stock": 266860
     },
     {
       "type": 2,
       "id": 20005,
-      "stock": 101058
+      "stock": 101224
     },
     {
       "type": 2,
@@ -42005,37 +42131,37 @@
     {
       "type": 2,
       "id": 22001,
-      "stock": 12
+      "stock": 3
     },
     {
       "type": 2,
       "id": 22002,
-      "stock": 171
+      "stock": 18
     },
     {
       "type": 2,
       "id": 22003,
-      "stock": 7633
+      "stock": 7307
     },
     {
       "type": 2,
       "id": 23001,
-      "stock": 133542
+      "stock": 133557
     },
     {
       "type": 2,
       "id": 23002,
-      "stock": 4660
-    },
-    {
-      "type": 2,
-      "id": 23003,
-      "stock": 300
+      "stock": 4669
     },
     {
       "type": 2,
       "id": 23004,
-      "stock": 240
+      "stock": 140
+    },
+    {
+      "type": 2,
+      "id": 24001,
+      "stock": 1
     },
     {
       "type": 2,
@@ -42055,37 +42181,37 @@
     {
       "type": 2,
       "id": 25001,
-      "stock": 1346
+      "stock": 1349
     },
     {
       "type": 2,
       "id": 25011,
-      "stock": 34396
+      "stock": 13896
     },
     {
       "type": 2,
       "id": 25012,
-      "stock": 28396
+      "stock": 7896
     },
     {
       "type": 2,
       "id": 25013,
-      "stock": 27730
+      "stock": 7230
     },
     {
       "type": 2,
       "id": 25014,
-      "stock": 39691
+      "stock": 19191
     },
     {
       "type": 2,
       "id": 25015,
-      "stock": 49342
+      "stock": 8342
     },
     {
       "type": 2,
       "id": 25021,
-      "stock": 55513
+      "stock": 7513
     },
     {
       "type": 2,
@@ -42100,7 +42226,7 @@
     {
       "type": 2,
       "id": 25202,
-      "stock": 2651
+      "stock": 2683
     },
     {
       "type": 2,
@@ -42110,7 +42236,7 @@
     {
       "type": 2,
       "id": 25204,
-      "stock": 1794
+      "stock": 1814
     },
     {
       "type": 2,
@@ -42125,12 +42251,12 @@
     {
       "type": 2,
       "id": 26201,
-      "stock": 801910
+      "stock": 809850
     },
     {
       "type": 2,
       "id": 26202,
-      "stock": 28449010
+      "stock": 28838380
     },
     {
       "type": 2,
@@ -42140,47 +42266,47 @@
     {
       "type": 2,
       "id": 26205,
-      "stock": 612
+      "stock": 691
     },
     {
       "type": 2,
       "id": 26206,
-      "stock": 438
+      "stock": 481
     },
     {
       "type": 2,
       "id": 26207,
-      "stock": 627
+      "stock": 712
     },
     {
       "type": 2,
       "id": 26208,
-      "stock": 468
+      "stock": 521
     },
     {
       "type": 2,
       "id": 26209,
-      "stock": 515
+      "stock": 592
     },
     {
       "type": 2,
       "id": 26210,
-      "stock": 478
+      "stock": 513
     },
     {
       "type": 2,
       "id": 26301,
-      "stock": 924
+      "stock": 1081
     },
     {
       "type": 2,
       "id": 26302,
-      "stock": 528
+      "stock": 628
     },
     {
       "type": 2,
       "id": 26303,
-      "stock": 455
+      "stock": 519
     },
     {
       "type": 2,
@@ -42320,7 +42446,7 @@
     {
       "type": 2,
       "id": 31021,
-      "stock": 307
+      "stock": 37
     },
     {
       "type": 2,
@@ -42545,7 +42671,7 @@
     {
       "type": 2,
       "id": 31080,
-      "stock": 287
+      "stock": 293
     },
     {
       "type": 2,
@@ -42570,7 +42696,7 @@
     {
       "type": 2,
       "id": 31086,
-      "stock": 35
+      "stock": 37
     },
     {
       "type": 2,
@@ -42600,7 +42726,7 @@
     {
       "type": 2,
       "id": 31093,
-      "stock": 373
+      "stock": 386
     },
     {
       "type": 2,
@@ -42800,7 +42926,7 @@
     {
       "type": 2,
       "id": 31144,
-      "stock": 27
+      "stock": 30
     },
     {
       "type": 2,
@@ -42830,7 +42956,7 @@
     {
       "type": 2,
       "id": 31156,
-      "stock": 155
+      "stock": 156
     },
     {
       "type": 2,
@@ -42880,7 +43006,7 @@
     {
       "type": 2,
       "id": 31169,
-      "stock": 20
+      "stock": 21
     },
     {
       "type": 2,
@@ -43170,7 +43296,7 @@
     {
       "type": 2,
       "id": 31260,
-      "stock": 147
+      "stock": 152
     },
     {
       "type": 2,
@@ -43200,7 +43326,7 @@
     {
       "type": 2,
       "id": 31268,
-      "stock": 221
+      "stock": 226
     },
     {
       "type": 2,
@@ -43495,7 +43621,7 @@
     {
       "type": 2,
       "id": 31358,
-      "stock": 35
+      "stock": 36
     },
     {
       "type": 2,
@@ -43550,7 +43676,12 @@
     {
       "type": 2,
       "id": 31410,
-      "stock": 18
+      "stock": 19
+    },
+    {
+      "type": 2,
+      "id": 31413,
+      "stock": 200
     },
     {
       "type": 2,
@@ -43915,22 +44046,22 @@
     {
       "type": 2,
       "id": 41000,
-      "stock": 71
+      "stock": 70
     },
     {
       "type": 2,
       "id": 50001,
-      "stock": 13
-    },
-    {
-      "type": 2,
-      "id": 50002,
       "stock": 18
     },
     {
       "type": 2,
+      "id": 50002,
+      "stock": 24
+    },
+    {
+      "type": 2,
       "id": 50003,
-      "stock": 16935
+      "stock": 16988
     },
     {
       "type": 2,
@@ -44460,7 +44591,7 @@
     {
       "type": 2,
       "id": 80001,
-      "stock": 562
+      "stock": 567
     },
     {
       "type": 2,
@@ -44470,17 +44601,17 @@
     {
       "type": 2,
       "id": 80003,
-      "stock": 353
+      "stock": 362
     },
     {
       "type": 2,
       "id": 80004,
-      "stock": 371
+      "stock": 381
     },
     {
       "type": 2,
       "id": 80005,
-      "stock": 313
+      "stock": 322
     },
     {
       "type": 2,
@@ -44500,52 +44631,52 @@
     {
       "type": 2,
       "id": 81101,
-      "stock": 494
+      "stock": 504
     },
     {
       "type": 2,
       "id": 81102,
-      "stock": 91
+      "stock": 95
     },
     {
       "type": 2,
       "id": 81103,
-      "stock": 75
+      "stock": 78
     },
     {
       "type": 2,
       "id": 81104,
-      "stock": 16
+      "stock": 26
     },
     {
       "type": 2,
       "id": 81105,
-      "stock": 150
+      "stock": 156
     },
     {
       "type": 2,
       "id": 81201,
-      "stock": 217
+      "stock": 222
     },
     {
       "type": 2,
       "id": 81202,
-      "stock": 125
+      "stock": 133
     },
     {
       "type": 2,
       "id": 81203,
-      "stock": 77
+      "stock": 86
     },
     {
       "type": 2,
       "id": 81204,
-      "stock": 9
+      "stock": 23
     },
     {
       "type": 2,
       "id": 81205,
-      "stock": 3
+      "stock": 8
     },
     {
       "type": 2,
@@ -44555,7 +44686,7 @@
     {
       "type": 2,
       "id": 81302,
-      "stock": 116
+      "stock": 120
     },
     {
       "type": 2,
@@ -44565,67 +44696,67 @@
     {
       "type": 2,
       "id": 81304,
-      "stock": 30
+      "stock": 36
     },
     {
       "type": 2,
       "id": 81305,
-      "stock": 117
+      "stock": 121
     },
     {
       "type": 2,
       "id": 81401,
-      "stock": 159
+      "stock": 164
     },
     {
       "type": 2,
       "id": 81402,
-      "stock": 147
+      "stock": 151
     },
     {
       "type": 2,
       "id": 81403,
-      "stock": 63
+      "stock": 78
     },
     {
       "type": 2,
       "id": 81404,
-      "stock": 50
+      "stock": 58
     },
     {
       "type": 2,
       "id": 81405,
-      "stock": 92
+      "stock": 96
     },
     {
       "type": 2,
       "id": 82101,
-      "stock": 303
+      "stock": 308
     },
     {
       "type": 2,
       "id": 82102,
-      "stock": 185
+      "stock": 189
     },
     {
       "type": 2,
       "id": 82103,
-      "stock": 77
+      "stock": 83
     },
     {
       "type": 2,
       "id": 82104,
-      "stock": 4
+      "stock": 10
     },
     {
       "type": 2,
       "id": 82105,
-      "stock": 17
+      "stock": 28
     },
     {
       "type": 2,
       "id": 82201,
-      "stock": 349
+      "stock": 359
     },
     {
       "type": 2,
@@ -44640,12 +44771,12 @@
     {
       "type": 2,
       "id": 82204,
-      "stock": 24
+      "stock": 38
     },
     {
       "type": 2,
       "id": 82205,
-      "stock": 88
+      "stock": 93
     },
     {
       "type": 2,
@@ -44660,17 +44791,17 @@
     {
       "type": 2,
       "id": 82303,
-      "stock": 21
+      "stock": 36
     },
     {
       "type": 2,
       "id": 82304,
-      "stock": 28
+      "stock": 30
     },
     {
       "type": 2,
       "id": 82305,
-      "stock": 56
+      "stock": 68
     },
     {
       "type": 2,
@@ -44685,52 +44816,52 @@
     {
       "type": 2,
       "id": 82403,
-      "stock": 26
+      "stock": 32
     },
     {
       "type": 2,
       "id": 82404,
-      "stock": 42
+      "stock": 50
     },
     {
       "type": 2,
       "id": 82405,
-      "stock": 44
+      "stock": 48
     },
     {
       "type": 2,
       "id": 83101,
-      "stock": 284
+      "stock": 289
     },
     {
       "type": 2,
       "id": 83102,
-      "stock": 192
+      "stock": 200
     },
     {
       "type": 2,
       "id": 83103,
-      "stock": 35
+      "stock": 47
     },
     {
       "type": 2,
       "id": 83104,
-      "stock": 7
+      "stock": 15
     },
     {
       "type": 2,
       "id": 83105,
-      "stock": 14
+      "stock": 21
     },
     {
       "type": 2,
       "id": 83201,
-      "stock": 233
+      "stock": 238
     },
     {
       "type": 2,
       "id": 83202,
-      "stock": 32
+      "stock": 40
     },
     {
       "type": 2,
@@ -44740,37 +44871,37 @@
     {
       "type": 2,
       "id": 83204,
-      "stock": 40
+      "stock": 46
     },
     {
       "type": 2,
       "id": 83205,
-      "stock": 63
+      "stock": 67
     },
     {
       "type": 2,
       "id": 83301,
-      "stock": 495
+      "stock": 500
     },
     {
       "type": 2,
       "id": 83302,
-      "stock": 24
+      "stock": 36
     },
     {
       "type": 2,
       "id": 83303,
-      "stock": 2
+      "stock": 8
     },
     {
       "type": 2,
       "id": 83304,
-      "stock": 20
+      "stock": 28
     },
     {
       "type": 2,
       "id": 83305,
-      "stock": 33
+      "stock": 39
     },
     {
       "type": 2,
@@ -44785,22 +44916,22 @@
     {
       "type": 2,
       "id": 83403,
-      "stock": 212
+      "stock": 218
     },
     {
       "type": 2,
       "id": 83404,
-      "stock": 204
+      "stock": 212
     },
     {
       "type": 2,
       "id": 83405,
-      "stock": 175
+      "stock": 183
     },
     {
       "type": 2,
       "id": 84101,
-      "stock": 467
+      "stock": 472
     },
     {
       "type": 2,
@@ -44810,72 +44941,72 @@
     {
       "type": 2,
       "id": 84103,
-      "stock": 50
+      "stock": 62
     },
     {
       "type": 2,
       "id": 84104,
-      "stock": 42
+      "stock": 48
     },
     {
       "type": 2,
       "id": 84105,
-      "stock": 143
+      "stock": 151
     },
     {
       "type": 2,
       "id": 84201,
-      "stock": 292
+      "stock": 307
     },
     {
       "type": 2,
       "id": 84202,
-      "stock": 170
+      "stock": 178
     },
     {
       "type": 2,
       "id": 84203,
-      "stock": 64
+      "stock": 76
     },
     {
       "type": 2,
       "id": 84204,
-      "stock": 39
+      "stock": 45
     },
     {
       "type": 2,
       "id": 84205,
-      "stock": 37
+      "stock": 45
     },
     {
       "type": 2,
       "id": 84301,
-      "stock": 272
+      "stock": 282
     },
     {
       "type": 2,
       "id": 84302,
-      "stock": 196
+      "stock": 204
     },
     {
       "type": 2,
       "id": 84303,
-      "stock": 55
+      "stock": 58
     },
     {
       "type": 2,
       "id": 84304,
-      "stock": 36
+      "stock": 40
     },
     {
       "type": 2,
       "id": 84305,
-      "stock": 150
+      "stock": 157
     },
     {
       "type": 2,
       "id": 84401,
-      "stock": 506
+      "stock": 511
     },
     {
       "type": 2,
@@ -44890,12 +45021,12 @@
     {
       "type": 2,
       "id": 84404,
-      "stock": 20
+      "stock": 26
     },
     {
       "type": 2,
       "id": 84405,
-      "stock": 170
+      "stock": 179
     },
     {
       "type": 2,
@@ -44905,22 +45036,22 @@
     {
       "type": 2,
       "id": 85102,
-      "stock": 118
+      "stock": 122
     },
     {
       "type": 2,
       "id": 85103,
-      "stock": 79
+      "stock": 88
     },
     {
       "type": 2,
       "id": 85104,
-      "stock": 27
+      "stock": 37
     },
     {
       "type": 2,
       "id": 85105,
-      "stock": 108
+      "stock": 114
     },
     {
       "type": 2,
@@ -44930,77 +45061,77 @@
     {
       "type": 2,
       "id": 85202,
-      "stock": 152
+      "stock": 168
     },
     {
       "type": 2,
       "id": 85203,
-      "stock": 60
-    },
-    {
-      "type": 2,
-      "id": 85204,
-      "stock": 31
-    },
-    {
-      "type": 2,
-      "id": 85205,
-      "stock": 151
-    },
-    {
-      "type": 2,
-      "id": 85301,
-      "stock": 435
-    },
-    {
-      "type": 2,
-      "id": 85302,
       "stock": 63
     },
     {
       "type": 2,
+      "id": 85204,
+      "stock": 39
+    },
+    {
+      "type": 2,
+      "id": 85205,
+      "stock": 159
+    },
+    {
+      "type": 2,
+      "id": 85301,
+      "stock": 440
+    },
+    {
+      "type": 2,
+      "id": 85302,
+      "stock": 67
+    },
+    {
+      "type": 2,
       "id": 85303,
-      "stock": 29
+      "stock": 32
     },
     {
       "type": 2,
       "id": 85304,
-      "stock": 21
+      "stock": 29
     },
     {
       "type": 2,
       "id": 85305,
-      "stock": 26
+      "stock": 31
     },
     {
       "type": 2,
       "id": 85401,
-      "stock": 698
+      "stock": 703
     },
     {
       "type": 2,
       "id": 85402,
-      "stock": 446
+      "stock": 450
     },
     {
       "type": 2,
       "id": 85403,
-      "stock": 427
+      "stock": 439
     },
     {
       "type": 2,
       "id": 85404,
-      "stock": 356
+      "stock": 366
     },
     {
       "type": 2,
       "id": 85405,
-      "stock": 324
+      "stock": 333
     },
     {
       "type": 2,
       "id": 86101,
-      "stock": 283
+      "stock": 288
     },
     {
       "type": 2,
@@ -45010,22 +45141,22 @@
     {
       "type": 2,
       "id": 86103,
-      "stock": 61
+      "stock": 67
     },
     {
       "type": 2,
       "id": 86104,
-      "stock": 40
+      "stock": 44
     },
     {
       "type": 2,
       "id": 86105,
-      "stock": 55
+      "stock": 64
     },
     {
       "type": 2,
       "id": 86201,
-      "stock": 459
+      "stock": 464
     },
     {
       "type": 2,
@@ -45035,42 +45166,42 @@
     {
       "type": 2,
       "id": 86203,
-      "stock": 40
+      "stock": 61
     },
     {
       "type": 2,
       "id": 86204,
-      "stock": 42
+      "stock": 50
     },
     {
       "type": 2,
       "id": 86205,
-      "stock": 129
+      "stock": 135
     },
     {
       "type": 2,
       "id": 86301,
-      "stock": 423
+      "stock": 428
     },
     {
       "type": 2,
       "id": 86302,
-      "stock": 231
+      "stock": 235
     },
     {
       "type": 2,
       "id": 86303,
-      "stock": 19
+      "stock": 34
     },
     {
       "type": 2,
       "id": 86304,
-      "stock": 32
+      "stock": 36
     },
     {
       "type": 2,
       "id": 86305,
-      "stock": 32
+      "stock": 37
     },
     {
       "type": 2,
@@ -45080,122 +45211,122 @@
     {
       "type": 2,
       "id": 86402,
-      "stock": 69
+      "stock": 77
     },
     {
       "type": 2,
       "id": 86403,
-      "stock": 50
+      "stock": 53
     },
     {
       "type": 2,
       "id": 86404,
-      "stock": 42
-    },
-    {
-      "type": 2,
-      "id": 86405,
-      "stock": 175
-    },
-    {
-      "type": 2,
-      "id": 87101,
-      "stock": 450
-    },
-    {
-      "type": 2,
-      "id": 87102,
-      "stock": 121
-    },
-    {
-      "type": 2,
-      "id": 87103,
-      "stock": 66
-    },
-    {
-      "type": 2,
-      "id": 87104,
-      "stock": 31
-    },
-    {
-      "type": 2,
-      "id": 87105,
-      "stock": 188
-    },
-    {
-      "type": 2,
-      "id": 87201,
-      "stock": 507
-    },
-    {
-      "type": 2,
-      "id": 87202,
-      "stock": 133
-    },
-    {
-      "type": 2,
-      "id": 87203,
-      "stock": 32
-    },
-    {
-      "type": 2,
-      "id": 87204,
-      "stock": 26
-    },
-    {
-      "type": 2,
-      "id": 87205,
-      "stock": 19
-    },
-    {
-      "type": 2,
-      "id": 87301,
-      "stock": 374
-    },
-    {
-      "type": 2,
-      "id": 87302,
-      "stock": 163
-    },
-    {
-      "type": 2,
-      "id": 87303,
       "stock": 52
     },
     {
       "type": 2,
+      "id": 86405,
+      "stock": 182
+    },
+    {
+      "type": 2,
+      "id": 87101,
+      "stock": 455
+    },
+    {
+      "type": 2,
+      "id": 87102,
+      "stock": 125
+    },
+    {
+      "type": 2,
+      "id": 87103,
+      "stock": 6
+    },
+    {
+      "type": 2,
+      "id": 87104,
+      "stock": 13
+    },
+    {
+      "type": 2,
+      "id": 87105,
+      "stock": 10
+    },
+    {
+      "type": 2,
+      "id": 87201,
+      "stock": 512
+    },
+    {
+      "type": 2,
+      "id": 87202,
+      "stock": 137
+    },
+    {
+      "type": 2,
+      "id": 87203,
+      "stock": 38
+    },
+    {
+      "type": 2,
+      "id": 87204,
+      "stock": 36
+    },
+    {
+      "type": 2,
+      "id": 87205,
+      "stock": 26
+    },
+    {
+      "type": 2,
+      "id": 87301,
+      "stock": 379
+    },
+    {
+      "type": 2,
+      "id": 87302,
+      "stock": 179
+    },
+    {
+      "type": 2,
+      "id": 87303,
+      "stock": 55
+    },
+    {
+      "type": 2,
       "id": 87304,
-      "stock": 20
+      "stock": 22
     },
     {
       "type": 2,
       "id": 87305,
-      "stock": 15
+      "stock": 21
     },
     {
       "type": 2,
       "id": 87401,
-      "stock": 355
+      "stock": 360
     },
     {
       "type": 2,
       "id": 87402,
-      "stock": 175
+      "stock": 183
     },
     {
       "type": 2,
       "id": 87403,
-      "stock": 61
+      "stock": 67
     },
     {
       "type": 2,
       "id": 87404,
-      "stock": 39
+      "stock": 45
     },
     {
       "type": 2,
       "id": 87405,
-      "stock": 124
+      "stock": 131
     },
     {
       "type": 2,
@@ -45205,12 +45336,12 @@
     {
       "type": 2,
       "id": 88102,
-      "stock": 182
+      "stock": 186
     },
     {
       "type": 2,
       "id": 88103,
-      "stock": 30
+      "stock": 36
     },
     {
       "type": 2,
@@ -45220,12 +45351,12 @@
     {
       "type": 2,
       "id": 88105,
-      "stock": 77
+      "stock": 87
     },
     {
       "type": 2,
       "id": 88201,
-      "stock": 417
+      "stock": 422
     },
     {
       "type": 2,
@@ -45240,12 +45371,12 @@
     {
       "type": 2,
       "id": 88204,
-      "stock": 26
+      "stock": 36
     },
     {
       "type": 2,
       "id": 88205,
-      "stock": 70
+      "stock": 81
     },
     {
       "type": 2,
@@ -45255,107 +45386,107 @@
     {
       "type": 2,
       "id": 88302,
-      "stock": 166
+      "stock": 174
     },
     {
       "type": 2,
       "id": 88303,
-      "stock": 26
+      "stock": 35
     },
     {
       "type": 2,
       "id": 88304,
-      "stock": 21
+      "stock": 27
     },
     {
       "type": 2,
       "id": 88305,
-      "stock": 11
+      "stock": 18
     },
     {
       "type": 2,
       "id": 88401,
-      "stock": 472
+      "stock": 477
     },
     {
       "type": 2,
       "id": 88402,
-      "stock": 117
+      "stock": 129
     },
     {
       "type": 2,
       "id": 88403,
-      "stock": 66
+      "stock": 69
     },
     {
       "type": 2,
       "id": 88404,
-      "stock": 46
+      "stock": 54
     },
     {
       "type": 2,
       "id": 88405,
-      "stock": 166
+      "stock": 173
     },
     {
       "type": 2,
       "id": 90002,
-      "stock": 2952520
+      "stock": 2960660
     },
     {
       "type": 2,
       "id": 90003,
-      "stock": 44752
+      "stock": 44772
     },
     {
       "type": 2,
       "id": 90004,
-      "stock": 178109
+      "stock": 178239
     },
     {
       "type": 2,
       "id": 90005,
-      "stock": 2249
+      "stock": 2263
     },
     {
       "type": 2,
       "id": 90006,
-      "stock": 23006
+      "stock": 23395
     },
     {
       "type": 2,
       "id": 90007,
-      "stock": 9333525
+      "stock": 9347945
     },
     {
       "type": 2,
       "id": 90008,
-      "stock": 13469
+      "stock": 9909
     },
     {
       "type": 2,
       "id": 90009,
-      "stock": 145860
+      "stock": 146270
     },
     {
       "type": 2,
       "id": 90010,
-      "stock": 197310
+      "stock": 197560
     },
     {
       "type": 2,
       "id": 90011,
-      "stock": 305920
+      "stock": 306200
     },
     {
       "type": 2,
       "id": 90012,
-      "stock": 351
+      "stock": 356
     },
     {
       "type": 2,
       "id": 90013,
-      "stock": 103425
+      "stock": 103445
     },
     {
       "type": 2,
@@ -45420,12 +45551,12 @@
     {
       "type": 2,
       "id": 99009,
-      "stock": 64
+      "stock": 66
     },
     {
       "type": 2,
       "id": 99013,
-      "stock": 80
+      "stock": 81
     },
     {
       "type": 2,
@@ -45547,7 +45678,7 @@
     {
       "type": 4,
       "id": 102162,
-      "stock": 271
+      "stock": 272
     },
     {
       "type": 4,
@@ -45562,7 +45693,7 @@
     {
       "type": 4,
       "id": 102192,
-      "stock": 341
+      "stock": 342
     },
     {
       "type": 4,
@@ -47217,17 +47348,17 @@
     {
       "type": 4,
       "id": 113011,
-      "stock": 1285
+      "stock": 1287
     },
     {
       "type": 4,
       "id": 113012,
-      "stock": 1180
+      "stock": 1181
     },
     {
       "type": 4,
       "id": 113013,
-      "stock": 1668
+      "stock": 1671
     },
     {
       "type": 4,
@@ -47237,32 +47368,32 @@
     {
       "type": 4,
       "id": 113101,
-      "stock": 1137
+      "stock": 1138
     },
     {
       "type": 4,
       "id": 113131,
-      "stock": 1380
+      "stock": 1382
     },
     {
       "type": 4,
       "id": 113162,
-      "stock": 1223
+      "stock": 1226
     },
     {
       "type": 4,
       "id": 113191,
-      "stock": 1455
+      "stock": 1457
     },
     {
       "type": 4,
       "id": 113221,
-      "stock": 1410
+      "stock": 1412
     },
     {
       "type": 4,
       "id": 113222,
-      "stock": 1564
+      "stock": 1565
     },
     {
       "type": 4,
@@ -47272,42 +47403,42 @@
     {
       "type": 4,
       "id": 113283,
-      "stock": 1634
+      "stock": 1636
     },
     {
       "type": 4,
       "id": 113342,
-      "stock": 1131
+      "stock": 1133
     },
     {
       "type": 4,
       "id": 113372,
-      "stock": 1676
+      "stock": 1679
     },
     {
       "type": 4,
       "id": 113401,
-      "stock": 1594
+      "stock": 1595
     },
     {
       "type": 4,
       "id": 113431,
-      "stock": 1389
+      "stock": 1392
     },
     {
       "type": 4,
       "id": 113521,
-      "stock": 1362
+      "stock": 1365
     },
     {
       "type": 4,
       "id": 113522,
-      "stock": 1039
+      "stock": 1040
     },
     {
       "type": 4,
       "id": 113551,
-      "stock": 1551
+      "stock": 1554
     },
     {
       "type": 4,
@@ -47317,32 +47448,32 @@
     {
       "type": 4,
       "id": 113553,
-      "stock": 1641
+      "stock": 1642
     },
     {
       "type": 4,
       "id": 113581,
-      "stock": 1384
+      "stock": 1387
     },
     {
       "type": 4,
       "id": 113611,
-      "stock": 1621
+      "stock": 1623
     },
     {
       "type": 4,
       "id": 113614,
-      "stock": 1701
+      "stock": 1702
     },
     {
       "type": 4,
       "id": 114011,
-      "stock": 1549
+      "stock": 1550
     },
     {
       "type": 4,
       "id": 114012,
-      "stock": 1274
+      "stock": 1276
     },
     {
       "type": 4,
@@ -47367,7 +47498,7 @@
     {
       "type": 4,
       "id": 114072,
-      "stock": 1303
+      "stock": 1304
     },
     {
       "type": 4,
@@ -47412,7 +47543,7 @@
     {
       "type": 4,
       "id": 114191,
-      "stock": 1788
+      "stock": 1790
     },
     {
       "type": 4,
@@ -47427,12 +47558,12 @@
     {
       "type": 4,
       "id": 114221,
-      "stock": 1446
+      "stock": 1449
     },
     {
       "type": 4,
       "id": 114222,
-      "stock": 2301
+      "stock": 2303
     },
     {
       "type": 4,
@@ -47452,22 +47583,22 @@
     {
       "type": 4,
       "id": 114281,
-      "stock": 1404
+      "stock": 1405
     },
     {
       "type": 4,
       "id": 114341,
-      "stock": 1674
+      "stock": 1675
     },
     {
       "type": 4,
       "id": 114371,
-      "stock": 1563
+      "stock": 1565
     },
     {
       "type": 4,
       "id": 114461,
-      "stock": 1598
+      "stock": 1600
     },
     {
       "type": 4,
@@ -47942,7 +48073,7 @@
     {
       "type": 4,
       "id": 116552,
-      "stock": 2423
+      "stock": 2427
     },
     {
       "type": 4,
@@ -48152,12 +48283,12 @@
     {
       "type": 4,
       "id": 118013,
-      "stock": 2085
+      "stock": 2091
     },
     {
       "type": 4,
       "id": 118014,
-      "stock": 2665
+      "stock": 2669
     },
     {
       "type": 4,
@@ -48172,7 +48303,7 @@
     {
       "type": 4,
       "id": 118074,
-      "stock": 1446
+      "stock": 1454
     },
     {
       "type": 4,
@@ -48187,12 +48318,12 @@
     {
       "type": 4,
       "id": 118103,
-      "stock": 1700
+      "stock": 1702
     },
     {
       "type": 4,
       "id": 118104,
-      "stock": 2002
+      "stock": 2004
     },
     {
       "type": 4,
@@ -48202,7 +48333,7 @@
     {
       "type": 4,
       "id": 118164,
-      "stock": 1334
+      "stock": 1338
     },
     {
       "type": 4,
@@ -48237,7 +48368,7 @@
     {
       "type": 4,
       "id": 118224,
-      "stock": 2435
+      "stock": 2437
     },
     {
       "type": 4,
@@ -48257,7 +48388,7 @@
     {
       "type": 4,
       "id": 118254,
-      "stock": 1076
+      "stock": 1082
     },
     {
       "type": 4,
@@ -48302,22 +48433,22 @@
     {
       "type": 4,
       "id": 118494,
-      "stock": 1513
+      "stock": 1517
     },
     {
       "type": 4,
       "id": 118521,
-      "stock": 616
+      "stock": 620
     },
     {
       "type": 4,
       "id": 118523,
-      "stock": 1782
+      "stock": 1786
     },
     {
       "type": 4,
       "id": 118524,
-      "stock": 1101
+      "stock": 1105
     },
     {
       "type": 4,
@@ -48347,17 +48478,17 @@
     {
       "type": 4,
       "id": 118582,
-      "stock": 1476
+      "stock": 1480
     },
     {
       "type": 4,
       "id": 118583,
-      "stock": 1548
+      "stock": 1556
     },
     {
       "type": 4,
       "id": 118584,
-      "stock": 2429
+      "stock": 2433
     },
     {
       "type": 4,
@@ -48367,7 +48498,7 @@
     {
       "type": 4,
       "id": 118612,
-      "stock": 2611
+      "stock": 2615
     },
     {
       "type": 4,
@@ -48382,12 +48513,12 @@
     {
       "type": 4,
       "id": 119011,
-      "stock": 2235
+      "stock": 2241
     },
     {
       "type": 4,
       "id": 119012,
-      "stock": 2004
+      "stock": 2010
     },
     {
       "type": 4,
@@ -48402,12 +48533,12 @@
     {
       "type": 4,
       "id": 119071,
-      "stock": 1143
+      "stock": 1149
     },
     {
       "type": 4,
       "id": 119072,
-      "stock": 759
+      "stock": 761
     },
     {
       "type": 4,
@@ -48422,12 +48553,12 @@
     {
       "type": 4,
       "id": 119101,
-      "stock": 1272
+      "stock": 1286
     },
     {
       "type": 4,
       "id": 119102,
-      "stock": 1158
+      "stock": 1162
     },
     {
       "type": 4,
@@ -48437,17 +48568,17 @@
     {
       "type": 4,
       "id": 119104,
-      "stock": 567
+      "stock": 571
     },
     {
       "type": 4,
       "id": 119161,
-      "stock": 1115
+      "stock": 1121
     },
     {
       "type": 4,
       "id": 119163,
-      "stock": 569
+      "stock": 573
     },
     {
       "type": 4,
@@ -48457,12 +48588,12 @@
     {
       "type": 4,
       "id": 119192,
-      "stock": 933
+      "stock": 937
     },
     {
       "type": 4,
       "id": 119221,
-      "stock": 2356
+      "stock": 2360
     },
     {
       "type": 4,
@@ -48482,12 +48613,12 @@
     {
       "type": 4,
       "id": 119251,
-      "stock": 1246
+      "stock": 1248
     },
     {
       "type": 4,
       "id": 119252,
-      "stock": 1342
+      "stock": 1352
     },
     {
       "type": 4,
@@ -48512,7 +48643,7 @@
     {
       "type": 4,
       "id": 119371,
-      "stock": 1348
+      "stock": 1352
     },
     {
       "type": 4,
@@ -48587,7 +48718,7 @@
     {
       "type": 4,
       "id": 119582,
-      "stock": 1233
+      "stock": 1237
     },
     {
       "type": 4,
@@ -48612,7 +48743,7 @@
     {
       "type": 4,
       "id": 119613,
-      "stock": 2305
+      "stock": 2309
     },
     {
       "type": 4,
@@ -48622,82 +48753,82 @@
     {
       "type": 4,
       "id": 122282,
-      "stock": 1486
+      "stock": 1488
     },
     {
       "type": 4,
       "id": 122311,
-      "stock": 1240
-    },
-    {
-      "type": 4,
-      "id": 122312,
-      "stock": 1522
-    },
-    {
-      "type": 4,
-      "id": 122341,
-      "stock": 1217
-    },
-    {
-      "type": 4,
-      "id": 122342,
-      "stock": 1570
-    },
-    {
-      "type": 4,
-      "id": 122371,
-      "stock": 1321
-    },
-    {
-      "type": 4,
-      "id": 122372,
-      "stock": 1596
-    },
-    {
-      "type": 4,
-      "id": 122401,
-      "stock": 1585
-    },
-    {
-      "type": 4,
-      "id": 122431,
       "stock": 1241
     },
     {
       "type": 4,
+      "id": 122312,
+      "stock": 1524
+    },
+    {
+      "type": 4,
+      "id": 122341,
+      "stock": 1219
+    },
+    {
+      "type": 4,
+      "id": 122342,
+      "stock": 1573
+    },
+    {
+      "type": 4,
+      "id": 122371,
+      "stock": 1322
+    },
+    {
+      "type": 4,
+      "id": 122372,
+      "stock": 1597
+    },
+    {
+      "type": 4,
+      "id": 122401,
+      "stock": 1587
+    },
+    {
+      "type": 4,
+      "id": 122431,
+      "stock": 1242
+    },
+    {
+      "type": 4,
       "id": 122432,
-      "stock": 1545
+      "stock": 1550
     },
     {
       "type": 4,
       "id": 122491,
-      "stock": 1118
+      "stock": 1119
     },
     {
       "type": 4,
       "id": 122493,
-      "stock": 1205
+      "stock": 1212
     },
     {
       "type": 4,
       "id": 122521,
-      "stock": 1543
+      "stock": 1548
     },
     {
       "type": 4,
       "id": 122613,
-      "stock": 1543
+      "stock": 1547
     },
     {
       "type": 4,
       "id": 122614,
-      "stock": 1392
+      "stock": 1394
     },
     {
       "type": 4,
       "id": 123041,
-      "stock": 1122
+      "stock": 1125
     },
     {
       "type": 4,
@@ -48707,32 +48838,32 @@
     {
       "type": 4,
       "id": 123072,
-      "stock": 1598
+      "stock": 1600
     },
     {
       "type": 4,
       "id": 123132,
-      "stock": 1649
+      "stock": 1652
     },
     {
       "type": 4,
       "id": 123161,
-      "stock": 1395
+      "stock": 1397
     },
     {
       "type": 4,
       "id": 123192,
-      "stock": 1071
+      "stock": 1074
     },
     {
       "type": 4,
       "id": 123193,
-      "stock": 1679
+      "stock": 1682
     },
     {
       "type": 4,
       "id": 123251,
-      "stock": 1243
+      "stock": 1246
     },
     {
       "type": 4,
@@ -48742,22 +48873,22 @@
     {
       "type": 4,
       "id": 123282,
-      "stock": 1179
+      "stock": 1181
     },
     {
       "type": 4,
       "id": 123311,
-      "stock": 1160
+      "stock": 1161
     },
     {
       "type": 4,
       "id": 123341,
-      "stock": 1295
+      "stock": 1296
     },
     {
       "type": 4,
       "id": 123343,
-      "stock": 1747
+      "stock": 1750
     },
     {
       "type": 4,
@@ -48767,32 +48898,32 @@
     {
       "type": 4,
       "id": 123432,
-      "stock": 1061
+      "stock": 1065
     },
     {
       "type": 4,
       "id": 123461,
-      "stock": 1106
+      "stock": 1108
     },
     {
       "type": 4,
       "id": 123491,
-      "stock": 954
+      "stock": 957
     },
     {
       "type": 4,
       "id": 123582,
-      "stock": 1206
+      "stock": 1207
     },
     {
       "type": 4,
       "id": 123583,
-      "stock": 1848
+      "stock": 1854
     },
     {
       "type": 4,
       "id": 123612,
-      "stock": 1109
+      "stock": 1111
     },
     {
       "type": 4,
@@ -48807,7 +48938,7 @@
     {
       "type": 4,
       "id": 124071,
-      "stock": 1692
+      "stock": 1695
     },
     {
       "type": 4,
@@ -48817,7 +48948,7 @@
     {
       "type": 4,
       "id": 124101,
-      "stock": 1638
+      "stock": 1640
     },
     {
       "type": 4,
@@ -48827,7 +48958,7 @@
     {
       "type": 4,
       "id": 124131,
-      "stock": 1746
+      "stock": 1748
     },
     {
       "type": 4,
@@ -48862,7 +48993,7 @@
     {
       "type": 4,
       "id": 124282,
-      "stock": 1342
+      "stock": 1343
     },
     {
       "type": 4,
@@ -48877,7 +49008,7 @@
     {
       "type": 4,
       "id": 124311,
-      "stock": 1648
+      "stock": 1649
     },
     {
       "type": 4,
@@ -48912,7 +49043,7 @@
     {
       "type": 4,
       "id": 124372,
-      "stock": 1448
+      "stock": 1449
     },
     {
       "type": 4,
@@ -48922,7 +49053,7 @@
     {
       "type": 4,
       "id": 124401,
-      "stock": 1698
+      "stock": 1699
     },
     {
       "type": 4,
@@ -48932,12 +49063,12 @@
     {
       "type": 4,
       "id": 124431,
-      "stock": 1550
+      "stock": 1552
     },
     {
       "type": 4,
       "id": 124432,
-      "stock": 2374
+      "stock": 2377
     },
     {
       "type": 4,
@@ -48957,12 +49088,12 @@
     {
       "type": 4,
       "id": 124491,
-      "stock": 283
+      "stock": 285
     },
     {
       "type": 4,
       "id": 124521,
-      "stock": 1594
+      "stock": 1596
     },
     {
       "type": 4,
@@ -49377,7 +49508,7 @@
     {
       "type": 4,
       "id": 126282,
-      "stock": 915
+      "stock": 919
     },
     {
       "type": 4,
@@ -49437,7 +49568,7 @@
     {
       "type": 4,
       "id": 127102,
-      "stock": 400
+      "stock": 404
     },
     {
       "type": 4,
@@ -49492,7 +49623,7 @@
     {
       "type": 4,
       "id": 127283,
-      "stock": 713
+      "stock": 717
     },
     {
       "type": 4,
@@ -49537,12 +49668,12 @@
     {
       "type": 4,
       "id": 128043,
-      "stock": 1260
+      "stock": 1268
     },
     {
       "type": 4,
       "id": 128044,
-      "stock": 985
+      "stock": 989
     },
     {
       "type": 4,
@@ -49562,17 +49693,17 @@
     {
       "type": 4,
       "id": 128133,
-      "stock": 1377
+      "stock": 1379
     },
     {
       "type": 4,
       "id": 128134,
-      "stock": 1305
+      "stock": 1309
     },
     {
       "type": 4,
       "id": 128161,
-      "stock": 689
+      "stock": 697
     },
     {
       "type": 4,
@@ -49582,7 +49713,7 @@
     {
       "type": 4,
       "id": 128194,
-      "stock": 1138
+      "stock": 1140
     },
     {
       "type": 4,
@@ -49597,7 +49728,7 @@
     {
       "type": 4,
       "id": 128283,
-      "stock": 1624
+      "stock": 1628
     },
     {
       "type": 4,
@@ -49622,7 +49753,7 @@
     {
       "type": 4,
       "id": 128314,
-      "stock": 916
+      "stock": 920
     },
     {
       "type": 4,
@@ -49647,12 +49778,12 @@
     {
       "type": 4,
       "id": 129041,
-      "stock": 1075
+      "stock": 1077
     },
     {
       "type": 4,
       "id": 129042,
-      "stock": 760
+      "stock": 764
     },
     {
       "type": 4,
@@ -49667,17 +49798,17 @@
     {
       "type": 4,
       "id": 129131,
-      "stock": 1298
+      "stock": 1302
     },
     {
       "type": 4,
       "id": 129132,
-      "stock": 1130
+      "stock": 1132
     },
     {
       "type": 4,
       "id": 129133,
-      "stock": 1188
+      "stock": 1194
     },
     {
       "type": 4,
@@ -49692,7 +49823,7 @@
     {
       "type": 4,
       "id": 129191,
-      "stock": 1123
+      "stock": 1131
     },
     {
       "type": 4,
@@ -49722,7 +49853,7 @@
     {
       "type": 4,
       "id": 129284,
-      "stock": 589
+      "stock": 593
     },
     {
       "type": 4,
@@ -49757,12 +49888,12 @@
     {
       "type": 4,
       "id": 129401,
-      "stock": 992
+      "stock": 996
     },
     {
       "type": 4,
       "id": 129402,
-      "stock": 1165
+      "stock": 1169
     },
     {
       "type": 4,
@@ -49772,72 +49903,72 @@
     {
       "type": 4,
       "id": 140001,
-      "stock": 362
+      "stock": 89
     },
     {
       "type": 4,
       "id": 150001,
-      "stock": 9284
+      "stock": 9297
     },
     {
       "type": 4,
       "id": 150002,
-      "stock": 13468
+      "stock": 13482
     },
     {
       "type": 4,
       "id": 150003,
-      "stock": 18925
+      "stock": 18934
     },
     {
       "type": 4,
       "id": 150004,
-      "stock": 18149
+      "stock": 18154
     },
     {
       "type": 4,
       "id": 150005,
-      "stock": 10929
+      "stock": 10935
     },
     {
       "type": 4,
       "id": 150006,
-      "stock": 10409
+      "stock": 10413
     },
     {
       "type": 4,
       "id": 150007,
-      "stock": 9637
+      "stock": 9643
     },
     {
       "type": 4,
       "id": 150008,
-      "stock": 11047
+      "stock": 11051
     },
     {
       "type": 4,
       "id": 150009,
-      "stock": 4193
+      "stock": 4194
     },
     {
       "type": 4,
       "id": 150010,
-      "stock": 2010
+      "stock": 2015
     },
     {
       "type": 4,
       "id": 11001032,
-      "stock": 1182
+      "stock": 1184
     },
     {
       "type": 4,
       "id": 11001033,
-      "stock": 602
+      "stock": 606
     },
     {
       "type": 4,
       "id": 11001034,
-      "stock": 275
+      "stock": 277
     },
     {
       "type": 4,
@@ -49892,12 +50023,12 @@
     {
       "type": 4,
       "id": 11007032,
-      "stock": 745
+      "stock": 747
     },
     {
       "type": 4,
       "id": 11007033,
-      "stock": 424
+      "stock": 426
     },
     {
       "type": 4,
@@ -49922,7 +50053,7 @@
     {
       "type": 4,
       "id": 11007038,
-      "stock": 564
+      "stock": 565
     },
     {
       "type": 4,
@@ -49932,7 +50063,7 @@
     {
       "type": 4,
       "id": 11007040,
-      "stock": 389
+      "stock": 393
     },
     {
       "type": 4,
@@ -49967,7 +50098,7 @@
     {
       "type": 4,
       "id": 11010035,
-      "stock": 510
+      "stock": 512
     },
     {
       "type": 4,
@@ -49977,7 +50108,7 @@
     {
       "type": 4,
       "id": 11010037,
-      "stock": 318
+      "stock": 319
     },
     {
       "type": 4,
@@ -49992,12 +50123,12 @@
     {
       "type": 4,
       "id": 11010040,
-      "stock": 301
+      "stock": 302
     },
     {
       "type": 4,
       "id": 11010041,
-      "stock": 176
+      "stock": 177
     },
     {
       "type": 4,
@@ -50017,7 +50148,7 @@
     {
       "type": 4,
       "id": 11016043,
-      "stock": 41
+      "stock": 42
     },
     {
       "type": 4,
@@ -50032,7 +50163,7 @@
     {
       "type": 4,
       "id": 11022032,
-      "stock": 1578
+      "stock": 1580
     },
     {
       "type": 4,
@@ -50042,7 +50173,7 @@
     {
       "type": 4,
       "id": 11022034,
-      "stock": 650
+      "stock": 652
     },
     {
       "type": 4,
@@ -50052,7 +50183,7 @@
     {
       "type": 4,
       "id": 11022036,
-      "stock": 1185
+      "stock": 1186
     },
     {
       "type": 4,
@@ -50077,7 +50208,7 @@
     {
       "type": 4,
       "id": 11022041,
-      "stock": 98
+      "stock": 99
     },
     {
       "type": 4,
@@ -50097,7 +50228,7 @@
     {
       "type": 4,
       "id": 11025033,
-      "stock": 846
+      "stock": 848
     },
     {
       "type": 4,
@@ -50122,7 +50253,7 @@
     {
       "type": 4,
       "id": 11025038,
-      "stock": 578
+      "stock": 579
     },
     {
       "type": 4,
@@ -50172,7 +50303,7 @@
     {
       "type": 4,
       "id": 11034040,
-      "stock": 179
+      "stock": 180
     },
     {
       "type": 4,
@@ -50182,7 +50313,7 @@
     {
       "type": 4,
       "id": 11040032,
-      "stock": 762
+      "stock": 763
     },
     {
       "type": 4,
@@ -50227,7 +50358,7 @@
     {
       "type": 4,
       "id": 11046037,
-      "stock": 392
+      "stock": 393
     },
     {
       "type": 4,
@@ -50307,7 +50438,7 @@
     {
       "type": 4,
       "id": 11055040,
-      "stock": 157
+      "stock": 159
     },
     {
       "type": 4,
@@ -50352,7 +50483,7 @@
     {
       "type": 4,
       "id": 11058038,
-      "stock": 360
+      "stock": 361
     },
     {
       "type": 4,
@@ -50422,12 +50553,12 @@
     {
       "type": 4,
       "id": 11061041,
-      "stock": 332
+      "stock": 333
     },
     {
       "type": 4,
       "id": 11061042,
-      "stock": 58
+      "stock": 59
     },
     {
       "type": 4,
@@ -50437,7 +50568,7 @@
     {
       "type": 4,
       "id": 12004033,
-      "stock": 596
+      "stock": 602
     },
     {
       "type": 4,
@@ -50472,12 +50603,12 @@
     {
       "type": 4,
       "id": 12004040,
-      "stock": 299
+      "stock": 303
     },
     {
       "type": 4,
       "id": 12004041,
-      "stock": 146
+      "stock": 147
     },
     {
       "type": 4,
@@ -50487,17 +50618,17 @@
     {
       "type": 4,
       "id": 12013032,
-      "stock": 750
+      "stock": 752
     },
     {
       "type": 4,
       "id": 12013033,
-      "stock": 547
+      "stock": 549
     },
     {
       "type": 4,
       "id": 12013034,
-      "stock": 495
+      "stock": 499
     },
     {
       "type": 4,
@@ -50517,7 +50648,7 @@
     {
       "type": 4,
       "id": 12013038,
-      "stock": 409
+      "stock": 410
     },
     {
       "type": 4,
@@ -50527,7 +50658,7 @@
     {
       "type": 4,
       "id": 12013040,
-      "stock": 295
+      "stock": 297
     },
     {
       "type": 4,
@@ -50562,7 +50693,7 @@
     {
       "type": 4,
       "id": 12016036,
-      "stock": 620
+      "stock": 621
     },
     {
       "type": 4,
@@ -50572,7 +50703,7 @@
     {
       "type": 4,
       "id": 12016038,
-      "stock": 495
+      "stock": 496
     },
     {
       "type": 4,
@@ -50582,7 +50713,7 @@
     {
       "type": 4,
       "id": 12016040,
-      "stock": 291
+      "stock": 292
     },
     {
       "type": 4,
@@ -50612,7 +50743,7 @@
     {
       "type": 4,
       "id": 12019036,
-      "stock": 381
+      "stock": 383
     },
     {
       "type": 4,
@@ -50627,7 +50758,7 @@
     {
       "type": 4,
       "id": 12019039,
-      "stock": 283
+      "stock": 285
     },
     {
       "type": 4,
@@ -50682,7 +50813,7 @@
     {
       "type": 4,
       "id": 12028039,
-      "stock": 403
+      "stock": 404
     },
     {
       "type": 4,
@@ -50692,12 +50823,12 @@
     {
       "type": 4,
       "id": 12028041,
-      "stock": 181
+      "stock": 182
     },
     {
       "type": 4,
       "id": 12028042,
-      "stock": 57
+      "stock": 58
     },
     {
       "type": 4,
@@ -50712,7 +50843,7 @@
     {
       "type": 4,
       "id": 12031034,
-      "stock": 495
+      "stock": 496
     },
     {
       "type": 4,
@@ -50722,7 +50853,7 @@
     {
       "type": 4,
       "id": 12031036,
-      "stock": 352
+      "stock": 354
     },
     {
       "type": 4,
@@ -50732,7 +50863,7 @@
     {
       "type": 4,
       "id": 12031038,
-      "stock": 176
+      "stock": 180
     },
     {
       "type": 4,
@@ -50747,7 +50878,7 @@
     {
       "type": 4,
       "id": 12031041,
-      "stock": 88
+      "stock": 89
     },
     {
       "type": 4,
@@ -50757,7 +50888,7 @@
     {
       "type": 4,
       "id": 12034039,
-      "stock": 349
+      "stock": 350
     },
     {
       "type": 4,
@@ -50797,17 +50928,17 @@
     {
       "type": 4,
       "id": 12037038,
-      "stock": 324
+      "stock": 325
     },
     {
       "type": 4,
       "id": 12037039,
-      "stock": 324
+      "stock": 325
     },
     {
       "type": 4,
       "id": 12037040,
-      "stock": 261
+      "stock": 263
     },
     {
       "type": 4,
@@ -50852,7 +50983,7 @@
     {
       "type": 4,
       "id": 12049038,
-      "stock": 313
+      "stock": 318
     },
     {
       "type": 4,
@@ -87027,27 +87158,6 @@
       "protection_flag": 1
     },
     {
-      "serial_id": 25244,
-      "ex_equipment_id": 4107251,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25245,
-      "ex_equipment_id": 4201251,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25246,
-      "ex_equipment_id": 4110202,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
       "serial_id": 25248,
       "ex_equipment_id": 4201502,
       "enhancement_pt": 0,
@@ -87106,13 +87216,6 @@
     {
       "serial_id": 25257,
       "ex_equipment_id": 4109302,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25258,
-      "ex_equipment_id": 4103202,
       "enhancement_pt": 0,
       "rank": 0,
       "protection_flag": 1
@@ -87183,13 +87286,6 @@
     {
       "serial_id": 25268,
       "ex_equipment_id": 4103351,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25269,
-      "ex_equipment_id": 4204101,
       "enhancement_pt": 0,
       "rank": 0,
       "protection_flag": 1
@@ -87307,20 +87403,6 @@
       "protection_flag": 1
     },
     {
-      "serial_id": 25287,
-      "ex_equipment_id": 4108101,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25288,
-      "ex_equipment_id": 4302251,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
       "serial_id": 25289,
       "ex_equipment_id": 4302530,
       "enhancement_pt": 0,
@@ -87405,20 +87487,6 @@
       "protection_flag": 1
     },
     {
-      "serial_id": 25301,
-      "ex_equipment_id": 4106101,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25302,
-      "ex_equipment_id": 4103101,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
       "serial_id": 25303,
       "ex_equipment_id": 4305351,
       "enhancement_pt": 0,
@@ -87477,13 +87545,6 @@
     {
       "serial_id": 25311,
       "ex_equipment_id": 4204351,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25312,
-      "ex_equipment_id": 4110101,
       "enhancement_pt": 0,
       "rank": 0,
       "protection_flag": 1
@@ -87601,13 +87662,6 @@
       "protection_flag": 1
     },
     {
-      "serial_id": 25329,
-      "ex_equipment_id": 4109101,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
       "serial_id": 25330,
       "ex_equipment_id": 4203302,
       "enhancement_pt": 0,
@@ -87645,20 +87699,6 @@
     {
       "serial_id": 25335,
       "ex_equipment_id": 4303301,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25336,
-      "ex_equipment_id": 4108101,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25337,
-      "ex_equipment_id": 4302101,
       "enhancement_pt": 0,
       "rank": 0,
       "protection_flag": 1
@@ -87708,27 +87748,6 @@
     {
       "serial_id": 25344,
       "ex_equipment_id": 4109303,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25345,
-      "ex_equipment_id": 4303101,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25346,
-      "ex_equipment_id": 4106201,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
-      "serial_id": 25347,
-      "ex_equipment_id": 4203203,
       "enhancement_pt": 0,
       "rank": 0,
       "protection_flag": 1
@@ -87923,13 +87942,6 @@
       "protection_flag": 1
     },
     {
-      "serial_id": 25375,
-      "ex_equipment_id": 4110202,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
       "serial_id": 25376,
       "ex_equipment_id": 4303351,
       "enhancement_pt": 0,
@@ -88098,13 +88110,6 @@
       "protection_flag": 1
     },
     {
-      "serial_id": 25400,
-      "ex_equipment_id": 4204202,
-      "enhancement_pt": 0,
-      "rank": 0,
-      "protection_flag": 1
-    },
-    {
       "serial_id": 25401,
       "ex_equipment_id": 4302351,
       "enhancement_pt": 0,
@@ -88182,8 +88187,162 @@
       "protection_flag": 1
     },
     {
-      "serial_id": 25412,
-      "ex_equipment_id": 4108202,
+      "serial_id": 25413,
+      "ex_equipment_id": 4204351,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25414,
+      "ex_equipment_id": 4305351,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25415,
+      "ex_equipment_id": 4305351,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25416,
+      "ex_equipment_id": 4305301,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25417,
+      "ex_equipment_id": 4204303,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25418,
+      "ex_equipment_id": 4204303,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25419,
+      "ex_equipment_id": 4304301,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25420,
+      "ex_equipment_id": 4204351,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25421,
+      "ex_equipment_id": 4303301,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25422,
+      "ex_equipment_id": 4303301,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25423,
+      "ex_equipment_id": 4303351,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25424,
+      "ex_equipment_id": 4201302,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25425,
+      "ex_equipment_id": 4301301,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25426,
+      "ex_equipment_id": 4106502,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25427,
+      "ex_equipment_id": 4106502,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25428,
+      "ex_equipment_id": 4201502,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25429,
+      "ex_equipment_id": 4302530,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25430,
+      "ex_equipment_id": 4302530,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25431,
+      "ex_equipment_id": 4302530,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25432,
+      "ex_equipment_id": 4302530,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25433,
+      "ex_equipment_id": 4202101,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25434,
+      "ex_equipment_id": 4107202,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 25435,
+      "ex_equipment_id": 4104251,
       "enhancement_pt": 0,
       "rank": 0,
       "protection_flag": 1
@@ -88215,8 +88374,24 @@
       "unit_id": 135401
     },
     {
+      "serial_id": 1625,
+      "unit_id": 133101
+    },
+    {
       "serial_id": 2584,
       "unit_id": 105701
+    },
+    {
+      "serial_id": 3508,
+      "unit_id": 133101
+    },
+    {
+      "serial_id": 3824,
+      "unit_id": 129001
+    },
+    {
+      "serial_id": 4952,
+      "unit_id": 129001
     },
     {
       "serial_id": 5037,
@@ -88243,8 +88418,24 @@
       "unit_id": 141101
     },
     {
+      "serial_id": 7367,
+      "unit_id": 133101
+    },
+    {
       "serial_id": 7721,
       "unit_id": 105701
+    },
+    {
+      "serial_id": 9544,
+      "unit_id": 106901
+    },
+    {
+      "serial_id": 10528,
+      "unit_id": 129001
+    },
+    {
+      "serial_id": 10543,
+      "unit_id": 106901
     },
     {
       "serial_id": 10672,
@@ -88257,6 +88448,14 @@
     {
       "serial_id": 11514,
       "unit_id": 141101
+    },
+    {
+      "serial_id": 13022,
+      "unit_id": 139801
+    },
+    {
+      "serial_id": 13040,
+      "unit_id": 106901
     },
     {
       "serial_id": 13474,
@@ -88285,6 +88484,14 @@
     {
       "serial_id": 22087,
       "unit_id": 135301
+    },
+    {
+      "serial_id": 22108,
+      "unit_id": 139801
+    },
+    {
+      "serial_id": 22302,
+      "unit_id": 139801
     }
   ],
   "shop": {
@@ -88812,11 +89019,6 @@
     {
       "exchange_id": 478,
       "current_point": 1,
-      "max_point": 200
-    },
-    {
-      "exchange_id": 480,
-      "current_point": 195,
       "max_point": 200
     }
   ],
@@ -96017,23 +96219,23 @@
     "talent_level_info_list": [
       {
         "talent_id": 1,
-        "total_point": 5130654
+        "total_point": 5151154
       },
       {
         "talent_id": 2,
-        "total_point": 5130654
+        "total_point": 5151154
       },
       {
         "talent_id": 3,
-        "total_point": 5192154
+        "total_point": 5212654
       },
       {
         "talent_id": 4,
-        "total_point": 5192154
+        "total_point": 5212654
       },
       {
         "talent_id": 5,
-        "total_point": 5192154
+        "total_point": 5233154
       }
     ],
     "talent_skill_last_enhanced_page_node_list": [
@@ -96376,13 +96578,21 @@
       {
         "node_id": 931,
         "enhance_level": 5
+      },
+      {
+        "node_id": 933,
+        "enhance_level": 5
+      },
+      {
+        "node_id": 936,
+        "enhance_level": 1
       }
     ],
     "team_skill_latest_node": {
-      "node_id": 140,
+      "node_id": 141,
       "enhance_level": 1
     },
-    "princess_knight_rank_exp": 83076620
+    "princess_knight_rank_exp": 83622120
   },
   "unit_role_list": [
     {
@@ -96454,7 +96664,7 @@
     {
       "unit_role_id": 7,
       "slot_level_1": 8,
-      "enhance_level_1": 2,
+      "enhance_level_1": 3,
       "slot_level_2": 8,
       "enhance_level_2": 3,
       "slot_level_3": 8,
@@ -97965,7 +98175,7 @@
       ]
     }
   ],
-  "daily_reset_time": 1795809600,
+  "daily_reset_time": 1795896000,
   "login_bonus_list": {
     "first": [],
     "normal": [],
@@ -98136,10 +98346,10 @@
     {
       "deck_number": 14,
       "unit_id_1": 1,
-      "unit_id_2": 135301,
-      "unit_id_3": 105901,
-      "unit_id_4": 130101,
-      "unit_id_5": 134001,
+      "unit_id_2": 105701,
+      "unit_id_3": 141101,
+      "unit_id_4": 135401,
+      "unit_id_5": 116001,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -101259,8 +101469,8 @@
       "exec_count": 1
     }
   ],
-  "present_count": 16,
-  "clan_like_count": 1,
+  "present_count": 4,
+  "clan_like_count": 0,
   "dispatch_units": [
     {
       "unit_id": 134901,
@@ -101274,7 +101484,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 100395040,
+      "current_dispatch_bonus": 100796454,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -101290,7 +101500,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 90371913,
+      "current_dispatch_bonus": 90825156,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -101304,7 +101514,7 @@
       "dispatch_count": 0,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 10914039,
+      "current_dispatch_bonus": 11298540,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -101320,7 +101530,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 129439117,
+      "current_dispatch_bonus": 129844303,
       "connect_rank": 0,
       "connect_rank_limit": 3
     }
@@ -101335,7 +101545,7 @@
   },
   "csc": {
     "weekly": {
-      "count": 6663,
+      "count": 8923,
       "max": 22500
     }
   },
@@ -101448,5 +101658,5 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1795792591
+  "last_modified": 1795887043
 }

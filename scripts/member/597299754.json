@@ -4,7 +4,7 @@
     "user_name": "Piero",
     "user_comment": "dc　dking20",
     "team_level": 397,
-    "user_stamina": 228,
+    "user_stamina": 392,
     "max_stamina": 455,
     "team_exp": 1467558,
     "favorite_unit_id": 112401,
@@ -48361,7 +48361,7 @@
     {
       "type": 2,
       "id": 22002,
-      "stock": 362
+      "stock": 364
     },
     {
       "type": 2,
@@ -51551,7 +51551,7 @@
     {
       "type": 2,
       "id": 90002,
-      "stock": 3594022
+      "stock": 3594082
     },
     {
       "type": 2,
@@ -51571,12 +51571,12 @@
     {
       "type": 2,
       "id": 90006,
-      "stock": 88379
+      "stock": 88459
     },
     {
       "type": 2,
       "id": 90007,
-      "stock": 9017875
+      "stock": 9017975
     },
     {
       "type": 2,
@@ -95309,152 +95309,7 @@
       "protection_flag": 1
     }
   ],
-  "user_clan_battle_ex_equip_restriction": [
-    {
-      "serial_id": 56,
-      "unit_id": 135301
-    },
-    {
-      "serial_id": 185,
-      "unit_id": 140601
-    },
-    {
-      "serial_id": 243,
-      "unit_id": 105901
-    },
-    {
-      "serial_id": 253,
-      "unit_id": 117201
-    },
-    {
-      "serial_id": 299,
-      "unit_id": 135301
-    },
-    {
-      "serial_id": 406,
-      "unit_id": 106901
-    },
-    {
-      "serial_id": 492,
-      "unit_id": 139101
-    },
-    {
-      "serial_id": 551,
-      "unit_id": 105901
-    },
-    {
-      "serial_id": 619,
-      "unit_id": 134001
-    },
-    {
-      "serial_id": 707,
-      "unit_id": 134001
-    },
-    {
-      "serial_id": 866,
-      "unit_id": 130101
-    },
-    {
-      "serial_id": 1393,
-      "unit_id": 138801
-    },
-    {
-      "serial_id": 1504,
-      "unit_id": 135301
-    },
-    {
-      "serial_id": 1928,
-      "unit_id": 139101
-    },
-    {
-      "serial_id": 2060,
-      "unit_id": 133101
-    },
-    {
-      "serial_id": 2255,
-      "unit_id": 105901
-    },
-    {
-      "serial_id": 2297,
-      "unit_id": 139101
-    },
-    {
-      "serial_id": 2385,
-      "unit_id": 129001
-    },
-    {
-      "serial_id": 2388,
-      "unit_id": 140601
-    },
-    {
-      "serial_id": 2927,
-      "unit_id": 130101
-    },
-    {
-      "serial_id": 3170,
-      "unit_id": 134001
-    },
-    {
-      "serial_id": 3364,
-      "unit_id": 106901
-    },
-    {
-      "serial_id": 3556,
-      "unit_id": 129501
-    },
-    {
-      "serial_id": 3619,
-      "unit_id": 130101
-    },
-    {
-      "serial_id": 3672,
-      "unit_id": 117201
-    },
-    {
-      "serial_id": 3926,
-      "unit_id": 138801
-    },
-    {
-      "serial_id": 4030,
-      "unit_id": 133101
-    },
-    {
-      "serial_id": 4115,
-      "unit_id": 129501
-    },
-    {
-      "serial_id": 4804,
-      "unit_id": 106901
-    },
-    {
-      "serial_id": 5070,
-      "unit_id": 129501
-    },
-    {
-      "serial_id": 5086,
-      "unit_id": 117201
-    },
-    {
-      "serial_id": 5493,
-      "unit_id": 138801
-    },
-    {
-      "serial_id": 6011,
-      "unit_id": 133101
-    },
-    {
-      "serial_id": 7270,
-      "unit_id": 129001
-    },
-    {
-      "serial_id": 10734,
-      "unit_id": 129001
-    },
-    {
-      "serial_id": 12840,
-      "unit_id": 140601
-    }
-  ],
+  "user_clan_battle_ex_equip_restriction": [],
   "shop": {
     "alchemy": {
       "max_count": 70,
@@ -95892,7 +95747,7 @@
       "rank_threshold_unit_num": 20
     },
     "talent_quest": {
-      "daily_clear_limit_count": 15,
+      "daily_clear_limit_count": 10,
       "recovery_max_count": 1,
       "recovery_cost": 50
     },
@@ -95924,36 +95779,8 @@
   },
   "max_storage_num": 200,
   "campaign_list": [
-    3687,
-    3690,
-    3691,
-    3692,
-    3693,
-    3694,
-    3695,
-    3696,
-    3697,
-    3698,
-    3699,
-    3700,
-    3701,
-    3702,
-    3703,
-    3704,
-    3705,
-    3706,
-    3707,
-    3708,
-    3709,
-    3711,
-    3712,
-    3713,
-    3714,
-    3715,
-    3716,
-    3717,
-    3718,
-    3719,
+    3720,
+    3721,
     5049,
     5050,
     5051,
@@ -105794,17 +105621,80 @@
       ]
     }
   ],
-  "daily_reset_time": 1795982400,
+  "daily_reset_time": 1796068800,
   "login_bonus_list": {
     "first": [],
-    "normal": [],
-    "campaign": [],
+    "normal": [
+      {
+        "campaign_id": 30000,
+        "total_count": 1157,
+        "rap": 1,
+        "count_num": 2,
+        "type": "normal",
+        "reward_type": 2,
+        "reward_id": 25012,
+        "reward_count": 10000
+      }
+    ],
+    "campaign": [
+      {
+        "campaign_id": 40026,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25203,
+        "reward_count": 45
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25201,
+        "reward_count": 45
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25205,
+        "reward_count": 45
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "campaign",
+        "reward_type": 12,
+        "reward_id": 94002,
+        "reward_count": 25000000
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25011,
+        "reward_count": 2500
+      }
+    ],
     "lottery": [],
     "adv": [],
     "countdown": [],
     "birthday": [],
     "story_read_process": []
   },
+  "receive_caravan_dice_count": 1,
   "deck_list": [
     {
       "deck_number": 1,
@@ -105964,11 +105854,11 @@
     },
     {
       "deck_number": 14,
-      "unit_id_1": 133101,
-      "unit_id_2": 1,
-      "unit_id_3": 106901,
-      "unit_id_4": 139101,
-      "unit_id_5": 129001,
+      "unit_id_1": 129501,
+      "unit_id_2": 140601,
+      "unit_id_3": 117201,
+      "unit_id_4": 138801,
+      "unit_id_5": 1,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -113354,6 +113244,15 @@
     }
   ],
   "user_my_party_tab": [],
+  "silent_reward_list": [
+    {
+      "id": 23004,
+      "type": 2,
+      "count": 10,
+      "stock": 20,
+      "received": 10
+    }
+  ],
   "mre_story_list": [
     {
       "mre_id": 30001,
@@ -113730,7 +113629,7 @@
       "exec_count": 1
     }
   ],
-  "present_count": 2,
+  "present_count": 16,
   "clan_like_count": 0,
   "dispatch_units": [
     {
@@ -113743,7 +113642,7 @@
       "dispatch_count": 14,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 31627740,
+      "current_dispatch_bonus": 31876606,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -113760,14 +113659,17 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 46154003,
+      "current_dispatch_bonus": 46413071,
       "connect_rank": 15,
       "connect_rank_limit": 15
     }
   ],
   "clan_battle": {
     "now_open": 1,
-    "is_interval": 0
+    "is_interval": 1,
+    "mode_change_limit_time": 1798081199,
+    "mode_change_limit_start_time": 1797649200,
+    "mode_change_limit_remind_time": 1797994799
   },
   "voice": {
     "birthday": 1202,
@@ -113775,8 +113677,8 @@
   },
   "csc": {
     "weekly": {
-      "count": 9475,
-      "max": 22500
+      "count": 0,
+      "max": 15000
     }
   },
   "part_maintenance_status": [],
@@ -113889,5 +113791,5 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1795941567
+  "last_modified": 1796000602
 }

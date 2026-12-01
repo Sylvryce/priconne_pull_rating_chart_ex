@@ -4,7 +4,7 @@
     "user_name": "Joker",
     "user_comment": "I　like　Rei　and　Neneka",
     "team_level": 397,
-    "user_stamina": 143,
+    "user_stamina": 291,
     "max_stamina": 455,
     "team_exp": 1467558,
     "favorite_unit_id": 133801,
@@ -86201,9 +86201,9 @@
       "exec_count": 0
     },
     "recover_stamina": {
-      "count": 38,
+      "count": 40,
       "max_count": 40,
-      "exec_count": 2,
+      "exec_count": 0,
       "recovery": 120,
       "cost": 40
     }
@@ -86680,7 +86680,7 @@
     5151,
     5152
   ],
-  "can_free_gacha": 0,
+  "can_free_gacha": 1,
   "can_campaign_gacha": 0,
   "can_guarantee_gacha": 1,
   "guarantee_gacha_counter_list": [
@@ -91213,10 +91213,6 @@
     "last_login_schedule_id": 1057,
     "max_cleared_ex_quest_id": 72570780
   },
-  "drj": {
-    "start_time": 1795402800,
-    "end_time": 1796050799
-  },
   "user_my_quest": [
     {
       "tab_number": 1,
@@ -94943,11 +94939,63 @@
       ]
     }
   ],
-  "daily_reset_time": 1796068800,
+  "daily_reset_time": 1796155200,
   "login_bonus_list": {
     "first": [],
-    "normal": [],
-    "campaign": [],
+    "normal": [
+      {
+        "campaign_id": 30000,
+        "total_count": 1378,
+        "rap": 1,
+        "count_num": 13,
+        "type": "normal",
+        "reward_type": 2,
+        "reward_id": 25021,
+        "reward_count": 5000
+      }
+    ],
+    "campaign": [
+      {
+        "campaign_id": 40026,
+        "total_count": 2,
+        "rap": 1,
+        "count_num": 2,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25202,
+        "reward_count": 90
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 2,
+        "rap": 1,
+        "count_num": 2,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25204,
+        "reward_count": 25
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 2,
+        "rap": 1,
+        "count_num": 2,
+        "type": "campaign",
+        "reward_type": 12,
+        "reward_id": 94002,
+        "reward_count": 25000000
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 2,
+        "rap": 1,
+        "count_num": 2,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25012,
+        "reward_count": 2500
+      }
+    ],
     "lottery": [],
     "adv": [],
     "countdown": [],
@@ -97359,6 +97407,15 @@
       "tab_name": "6＊"
     }
   ],
+  "silent_reward_list": [
+    {
+      "id": 23004,
+      "type": 2,
+      "count": 10,
+      "stock": 10,
+      "received": 10
+    }
+  ],
   "mre_story_list": [
     {
       "mre_id": 30001,
@@ -97655,8 +97712,8 @@
       "exec_count": 1
     }
   ],
-  "present_count": 10,
-  "clan_like_count": 1,
+  "present_count": 24,
+  "clan_like_count": 0,
   "dispatch_units": [
     {
       "unit_id": 136001,
@@ -97668,7 +97725,7 @@
       "dispatch_count": 0,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 38608396,
+      "current_dispatch_bonus": 38821755,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -97682,7 +97739,7 @@
       "dispatch_count": 0,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 39134679,
+      "current_dispatch_bonus": 39350947,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -97698,7 +97755,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 7165809,
+      "current_dispatch_bonus": 7388832,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -97712,7 +97769,7 @@
       "dispatch_count": 16,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 10474941,
+      "current_dispatch_bonus": 10687186,
       "connect_rank": 15,
       "connect_rank_limit": 15
     }
@@ -97858,5 +97915,7 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1796018357
+  "add_present_count": 1,
+  "upper_limit_flag": true,
+  "last_modified": 1796071375
 }

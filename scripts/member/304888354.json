@@ -4,7 +4,7 @@
     "user_name": "Sam",
     "user_comment": "Im　back",
     "team_level": 397,
-    "user_stamina": 431,
+    "user_stamina": 266,
     "max_stamina": 455,
     "team_exp": 1467558,
     "favorite_unit_id": 114001,
@@ -14,19 +14,19 @@
       "emblem_id": 10201409,
       "ex_value": 0
     },
-    "stamina_full_recovery_time": 1796396941
+    "stamina_full_recovery_time": 1796540606
   },
   "user_jewel": {
     "jewel": 3365,
-    "free_jewel": 89055,
+    "free_jewel": 89335,
     "paid_jewel": 3365
   },
   "user_gold": {
-    "gold_id_free": 999997699,
+    "gold_id_free": 999998349,
     "gold_id_pay": 24000
   },
   "user_gold_bank_info": {
-    "bank_gold": 24424876244,
+    "bank_gold": 24489255244,
     "highest_bank_gold": 25251255004
   },
   "unit_list": [
@@ -1592,7 +1592,7 @@
       "connect_rank": 6,
       "connect_rank_limit": 6,
       "exceed_stage": 1,
-      "unit_exp": 38932150,
+      "unit_exp": 38932474,
       "union_burst": [
         {
           "skill_id": 1012011,
@@ -2277,11 +2277,37 @@
         },
         {
           "slot": 2,
-          "serial_id": 6128
+          "serial_id": 12890,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 3,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 3,
-          "serial_id": 15066,
+          "serial_id": 11513,
           "sub_status": [
             {
               "slot_number": 1,
@@ -2297,15 +2323,15 @@
             },
             {
               "slot_number": 3,
-              "status": 1,
-              "step": 3,
-              "is_lock": 0
+              "status": 2,
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 4,
-              "status": 6,
-              "step": 4,
-              "is_lock": 0
+              "status": 2,
+              "step": 5,
+              "is_lock": 1
             }
           ]
         }
@@ -7200,63 +7226,11 @@
         },
         {
           "slot": 2,
-          "serial_id": 20051,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 14574
         },
         {
           "slot": 3,
-          "serial_id": 11513,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 2,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 2,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 2,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 2,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 10691
         }
       ],
       "cb_ex_equip_slot": [
@@ -7290,7 +7264,7 @@
       "connect_rank": 6,
       "connect_rank_limit": 6,
       "exceed_stage": 1,
-      "unit_exp": 38932150,
+      "unit_exp": 38932474,
       "union_burst": [
         {
           "skill_id": 1058011,
@@ -7376,11 +7350,63 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 4508
+          "serial_id": 20518,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 3,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 2,
-          "serial_id": 6619
+          "serial_id": 12291,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 4,
+              "is_lock": 0
+            },
+            {
+              "slot_number": 2,
+              "status": 12,
+              "step": 4,
+              "is_lock": 0
+            },
+            {
+              "slot_number": 3,
+              "status": 2,
+              "step": 2,
+              "is_lock": 0
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 3,
@@ -8614,30 +8640,30 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 12187,
+          "serial_id": 13887,
           "sub_status": [
             {
               "slot_number": 1,
-              "status": 2,
-              "step": 3,
-              "is_lock": 0
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 2,
-              "status": 2,
+              "status": 12,
               "step": 4,
               "is_lock": 1
             },
             {
               "slot_number": 3,
-              "status": 2,
+              "status": 12,
               "step": 5,
               "is_lock": 1
             },
             {
               "slot_number": 4,
-              "status": 2,
-              "step": 4,
+              "status": 12,
+              "step": 5,
               "is_lock": 1
             }
           ]
@@ -8792,11 +8818,63 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 6160
+          "serial_id": 8230,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 3,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 2,
-          "serial_id": 14574
+          "serial_id": 20051,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 3,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 3,
@@ -33847,63 +33925,11 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 20518,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 4508
         },
         {
           "slot": 2,
-          "serial_id": 15228,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 6128
         },
         {
           "slot": 3,
@@ -36122,7 +36148,7 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 10754,
+          "serial_id": 13063,
           "sub_status": [
             {
               "slot_number": 1,
@@ -36133,43 +36159,43 @@
             {
               "slot_number": 2,
               "status": 12,
-              "step": 4,
-              "is_lock": 0
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 3,
               "status": 12,
-              "step": 4,
-              "is_lock": 0
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 4,
               "status": 12,
-              "step": 4,
-              "is_lock": 0
+              "step": 5,
+              "is_lock": 1
             }
           ]
         },
         {
           "slot": 2,
-          "serial_id": 12291,
+          "serial_id": 13267,
           "sub_status": [
             {
               "slot_number": 1,
               "status": 12,
-              "step": 4,
-              "is_lock": 0
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 2,
               "status": 12,
-              "step": 4,
-              "is_lock": 0
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 3,
-              "status": 2,
-              "step": 2,
+              "status": 12,
+              "step": 4,
               "is_lock": 0
             },
             {
@@ -36182,7 +36208,33 @@
         },
         {
           "slot": 3,
-          "serial_id": 10691
+          "serial_id": 15066,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 2,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 2,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 3,
+              "status": 1,
+              "step": 3,
+              "is_lock": 0
+            },
+            {
+              "slot_number": 4,
+              "status": 6,
+              "step": 4,
+              "is_lock": 0
+            }
+          ]
         }
       ],
       "cb_ex_equip_slot": [
@@ -38500,7 +38552,7 @@
       "connect_rank": 15,
       "connect_rank_limit": 15,
       "exceed_stage": 1,
-      "unit_exp": 40080573,
+      "unit_exp": 40080897,
       "union_burst": [
         {
           "skill_id": 1346001,
@@ -38857,41 +38909,67 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 9980,
+          "serial_id": 17101,
           "sub_status": [
             {
               "slot_number": 1,
-              "status": 2,
-              "step": 2,
-              "is_lock": 0
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 2,
-              "status": 2,
-              "step": 4,
-              "is_lock": 0
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 3,
               "status": 12,
-              "step": 4,
-              "is_lock": 0
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 4,
-              "status": 2,
+              "status": 12,
               "step": 5,
-              "is_lock": 0
+              "is_lock": 1
             }
           ]
         },
         {
           "slot": 2,
-          "serial_id": 9714
+          "serial_id": 15228,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 3,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 3,
-          "serial_id": 12704,
+          "serial_id": 11286,
           "sub_status": [
             {
               "slot_number": 1,
@@ -38901,21 +38979,21 @@
             },
             {
               "slot_number": 2,
-              "status": 1,
-              "step": 4,
-              "is_lock": 0
+              "status": 2,
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 3,
-              "status": 6,
-              "step": 2,
-              "is_lock": 0
+              "status": 2,
+              "step": 5,
+              "is_lock": 1
             },
             {
               "slot_number": 4,
               "status": 2,
-              "step": 4,
-              "is_lock": 0
+              "step": 5,
+              "is_lock": 1
             }
           ]
         }
@@ -39035,30 +39113,30 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 13887,
+          "serial_id": 12187,
           "sub_status": [
             {
               "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
+              "status": 2,
+              "step": 3,
+              "is_lock": 0
             },
             {
               "slot_number": 2,
-              "status": 12,
+              "status": 2,
               "step": 4,
               "is_lock": 1
             },
             {
               "slot_number": 3,
-              "status": 12,
+              "status": 2,
               "step": 5,
               "is_lock": 1
             },
             {
               "slot_number": 4,
-              "status": 12,
-              "step": 5,
+              "status": 2,
+              "step": 4,
               "is_lock": 1
             }
           ]
@@ -39391,33 +39469,7 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 8230,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 6160
         },
         {
           "slot": 2,
@@ -39820,7 +39872,7 @@
       "connect_rank": 15,
       "connect_rank_limit": 15,
       "exceed_stage": 1,
-      "unit_exp": 40080788,
+      "unit_exp": 40081112,
       "union_burst": [
         {
           "skill_id": 1354001,
@@ -42104,7 +42156,7 @@
       "connect_rank": 15,
       "connect_rank_limit": 15,
       "exceed_stage": 1,
-      "unit_exp": 40078815,
+      "unit_exp": 40079139,
       "union_burst": [
         {
           "skill_id": 1382001,
@@ -42178,33 +42230,7 @@
         },
         {
           "slot": 2,
-          "serial_id": 12890,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 9714
         },
         {
           "slot": 3,
@@ -42343,7 +42369,7 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 13063,
+          "serial_id": 10754,
           "sub_status": [
             {
               "slot_number": 1,
@@ -42354,38 +42380,8 @@
             {
               "slot_number": 2,
               "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
-        },
-        {
-          "slot": 2,
-          "serial_id": 13267,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
+              "step": 4,
+              "is_lock": 0
             },
             {
               "slot_number": 3,
@@ -42396,10 +42392,14 @@
             {
               "slot_number": 4,
               "status": 12,
-              "step": 5,
-              "is_lock": 1
+              "step": 4,
+              "is_lock": 0
             }
           ]
+        },
+        {
+          "slot": 2,
+          "serial_id": 6619
         },
         {
           "slot": 3,
@@ -45550,31 +45550,31 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 17101,
+          "serial_id": 9980,
           "sub_status": [
             {
               "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
+              "status": 2,
+              "step": 2,
+              "is_lock": 0
             },
             {
               "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
+              "status": 2,
+              "step": 4,
+              "is_lock": 0
             },
             {
               "slot_number": 3,
               "status": 12,
-              "step": 5,
-              "is_lock": 1
+              "step": 4,
+              "is_lock": 0
             },
             {
               "slot_number": 4,
-              "status": 12,
+              "status": 2,
               "step": 5,
-              "is_lock": 1
+              "is_lock": 0
             }
           ]
         },
@@ -46596,7 +46596,7 @@
         },
         {
           "slot": 3,
-          "serial_id": 11286,
+          "serial_id": 12704,
           "sub_status": [
             {
               "slot_number": 1,
@@ -46606,21 +46606,21 @@
             },
             {
               "slot_number": 2,
-              "status": 2,
-              "step": 5,
-              "is_lock": 1
+              "status": 1,
+              "step": 4,
+              "is_lock": 0
             },
             {
               "slot_number": 3,
-              "status": 2,
-              "step": 5,
-              "is_lock": 1
+              "status": 6,
+              "step": 2,
+              "is_lock": 0
             },
             {
               "slot_number": 4,
               "status": 2,
-              "step": 5,
-              "is_lock": 1
+              "step": 4,
+              "is_lock": 0
             }
           ]
         }
@@ -50693,27 +50693,27 @@
     {
       "type": 2,
       "id": 20001,
-      "stock": 1045
+      "stock": 1077
     },
     {
       "type": 2,
       "id": 20002,
-      "stock": 2641
+      "stock": 2826
     },
     {
       "type": 2,
       "id": 20003,
-      "stock": 725
+      "stock": 775
     },
     {
       "type": 2,
       "id": 20004,
-      "stock": 295489
+      "stock": 295608
     },
     {
       "type": 2,
       "id": 20005,
-      "stock": 135151
+      "stock": 135222
     },
     {
       "type": 2,
@@ -50733,12 +50733,12 @@
     {
       "type": 2,
       "id": 22001,
-      "stock": 19
+      "stock": 22
     },
     {
       "type": 2,
       "id": 22002,
-      "stock": 43
+      "stock": 56
     },
     {
       "type": 2,
@@ -50748,12 +50748,17 @@
     {
       "type": 2,
       "id": 23001,
-      "stock": 163123
+      "stock": 163161
     },
     {
       "type": 2,
       "id": 23002,
-      "stock": 1516
+      "stock": 1525
+    },
+    {
+      "type": 2,
+      "id": 23003,
+      "stock": 100
     },
     {
       "type": 2,
@@ -50768,37 +50773,37 @@
     {
       "type": 2,
       "id": 25001,
-      "stock": 8238
+      "stock": 8241
     },
     {
       "type": 2,
       "id": 25011,
-      "stock": 98917
+      "stock": 103657
     },
     {
       "type": 2,
       "id": 25012,
-      "stock": 39565
+      "stock": 43765
     },
     {
       "type": 2,
       "id": 25013,
-      "stock": 74465
+      "stock": 78661
     },
     {
       "type": 2,
       "id": 25014,
-      "stock": 96118
+      "stock": 76326
     },
     {
       "type": 2,
       "id": 25015,
-      "stock": 98750
+      "stock": 105458
     },
     {
       "type": 2,
       "id": 25021,
-      "stock": 10218
+      "stock": 19405
     },
     {
       "type": 2,
@@ -50808,7 +50813,7 @@
     {
       "type": 2,
       "id": 25201,
-      "stock": 4787
+      "stock": 4860
     },
     {
       "type": 2,
@@ -50818,17 +50823,17 @@
     {
       "type": 2,
       "id": 25203,
-      "stock": 3937
+      "stock": 4010
     },
     {
       "type": 2,
       "id": 25204,
-      "stock": 2641
+      "stock": 2651
     },
     {
       "type": 2,
       "id": 25205,
-      "stock": 6332
+      "stock": 6432
     },
     {
       "type": 2,
@@ -50838,12 +50843,12 @@
     {
       "type": 2,
       "id": 26201,
-      "stock": 1047500
+      "stock": 1054540
     },
     {
       "type": 2,
       "id": 26202,
-      "stock": 9658840
+      "stock": 9880260
     },
     {
       "type": 2,
@@ -50853,47 +50858,47 @@
     {
       "type": 2,
       "id": 26205,
-      "stock": 975
+      "stock": 1009
     },
     {
       "type": 2,
       "id": 26206,
-      "stock": 481
+      "stock": 498
     },
     {
       "type": 2,
       "id": 26207,
-      "stock": 870
+      "stock": 892
     },
     {
       "type": 2,
       "id": 26208,
-      "stock": 718
+      "stock": 742
     },
     {
       "type": 2,
       "id": 26209,
-      "stock": 947
+      "stock": 970
     },
     {
       "type": 2,
       "id": 26210,
-      "stock": 643
+      "stock": 669
     },
     {
       "type": 2,
       "id": 26301,
-      "stock": 1801
+      "stock": 1864
     },
     {
       "type": 2,
       "id": 26302,
-      "stock": 919
+      "stock": 941
     },
     {
       "type": 2,
       "id": 26303,
-      "stock": 144
+      "stock": 173
     },
     {
       "type": 2,
@@ -51183,7 +51188,7 @@
     {
       "type": 2,
       "id": 31061,
-      "stock": 197
+      "stock": 198
     },
     {
       "type": 2,
@@ -51378,7 +51383,7 @@
     {
       "type": 2,
       "id": 31108,
-      "stock": 219
+      "stock": 221
     },
     {
       "type": 2,
@@ -51458,7 +51463,7 @@
     {
       "type": 2,
       "id": 31126,
-      "stock": 42
+      "stock": 43
     },
     {
       "type": 2,
@@ -51473,7 +51478,7 @@
     {
       "type": 2,
       "id": 31129,
-      "stock": 117
+      "stock": 120
     },
     {
       "type": 2,
@@ -51743,7 +51748,7 @@
     {
       "type": 2,
       "id": 31210,
-      "stock": 7
+      "stock": 8
     },
     {
       "type": 2,
@@ -51988,7 +51993,7 @@
     {
       "type": 2,
       "id": 31268,
-      "stock": 15
+      "stock": 20
     },
     {
       "type": 2,
@@ -52023,7 +52028,7 @@
     {
       "type": 2,
       "id": 31276,
-      "stock": 21
+      "stock": 24
     },
     {
       "type": 2,
@@ -52083,7 +52088,7 @@
     {
       "type": 2,
       "id": 31294,
-      "stock": 77
+      "stock": 79
     },
     {
       "type": 2,
@@ -52193,7 +52198,7 @@
     {
       "type": 2,
       "id": 31329,
-      "stock": 14
+      "stock": 15
     },
     {
       "type": 2,
@@ -52243,7 +52248,7 @@
     {
       "type": 2,
       "id": 31344,
-      "stock": 12
+      "stock": 15
     },
     {
       "type": 2,
@@ -52848,12 +52853,12 @@
     {
       "type": 2,
       "id": 50002,
-      "stock": 92
+      "stock": 99
     },
     {
       "type": 2,
       "id": 50003,
-      "stock": 67973
+      "stock": 68015
     },
     {
       "type": 2,
@@ -53298,7 +53303,12 @@
     {
       "type": 2,
       "id": 62221,
-      "stock": 465
+      "stock": 620
+    },
+    {
+      "type": 2,
+      "id": 70030,
+      "stock": 12
     },
     {
       "type": 2,
@@ -54143,52 +54153,52 @@
     {
       "type": 2,
       "id": 90002,
-      "stock": 3229562
+      "stock": 3206922
     },
     {
       "type": 2,
       "id": 90003,
-      "stock": 294685
+      "stock": 295824
     },
     {
       "type": 2,
       "id": 90004,
-      "stock": 510656
+      "stock": 511813
     },
     {
       "type": 2,
       "id": 90005,
-      "stock": 13845
+      "stock": 13856
     },
     {
       "type": 2,
       "id": 90006,
-      "stock": 38649
+      "stock": 37849
     },
     {
       "type": 2,
       "id": 90007,
-      "stock": 35208000
+      "stock": 35210790
     },
     {
       "type": 2,
       "id": 90008,
-      "stock": 70416
+      "stock": 72056
     },
     {
       "type": 2,
       "id": 90009,
-      "stock": 164700
+      "stock": 165030
     },
     {
       "type": 2,
       "id": 90010,
-      "stock": 139430
+      "stock": 139620
     },
     {
       "type": 2,
       "id": 90011,
-      "stock": 193990
+      "stock": 194230
     },
     {
       "type": 2,
@@ -54198,7 +54208,7 @@
     {
       "type": 2,
       "id": 90013,
-      "stock": 125155
+      "stock": 125175
     },
     {
       "type": 2,
@@ -54273,17 +54283,17 @@
     {
       "type": 2,
       "id": 99009,
-      "stock": 98
+      "stock": 99
     },
     {
       "type": 2,
       "id": 99013,
-      "stock": 90
+      "stock": 91
     },
     {
       "type": 2,
       "id": 99015,
-      "stock": 571810
+      "stock": 581360
     }
   ],
   "user_equip": [
@@ -55740,7 +55750,7 @@
     {
       "type": 4,
       "id": 114013,
-      "stock": 2506
+      "stock": 2507
     },
     {
       "type": 4,
@@ -55940,7 +55950,7 @@
     {
       "type": 4,
       "id": 115073,
-      "stock": 737
+      "stock": 738
     },
     {
       "type": 4,
@@ -56020,7 +56030,7 @@
     {
       "type": 4,
       "id": 115194,
-      "stock": 731
+      "stock": 732
     },
     {
       "type": 4,
@@ -56085,7 +56095,7 @@
     {
       "type": 4,
       "id": 115346,
-      "stock": 1006
+      "stock": 1008
     },
     {
       "type": 4,
@@ -56120,7 +56130,7 @@
     {
       "type": 4,
       "id": 115551,
-      "stock": 1406
+      "stock": 1407
     },
     {
       "type": 4,
@@ -56145,7 +56155,7 @@
     {
       "type": 4,
       "id": 115556,
-      "stock": 3359
+      "stock": 3360
     },
     {
       "type": 4,
@@ -56255,7 +56265,7 @@
     {
       "type": 4,
       "id": 116131,
-      "stock": 1992
+      "stock": 1996
     },
     {
       "type": 4,
@@ -56280,7 +56290,7 @@
     {
       "type": 4,
       "id": 116193,
-      "stock": 2292
+      "stock": 2295
     },
     {
       "type": 4,
@@ -56290,7 +56300,7 @@
     {
       "type": 4,
       "id": 116312,
-      "stock": 1596
+      "stock": 1599
     },
     {
       "type": 4,
@@ -56305,7 +56315,7 @@
     {
       "type": 4,
       "id": 116401,
-      "stock": 1252
+      "stock": 1253
     },
     {
       "type": 4,
@@ -56350,7 +56360,7 @@
     {
       "type": 4,
       "id": 116582,
-      "stock": 2456
+      "stock": 2459
     },
     {
       "type": 4,
@@ -56360,7 +56370,7 @@
     {
       "type": 4,
       "id": 116611,
-      "stock": 1213
+      "stock": 1215
     },
     {
       "type": 4,
@@ -56555,7 +56565,7 @@
     {
       "type": 4,
       "id": 118071,
-      "stock": 2013
+      "stock": 2017
     },
     {
       "type": 4,
@@ -56570,7 +56580,7 @@
     {
       "type": 4,
       "id": 118101,
-      "stock": 1317
+      "stock": 1321
     },
     {
       "type": 4,
@@ -56585,12 +56595,12 @@
     {
       "type": 4,
       "id": 118104,
-      "stock": 4497
+      "stock": 4501
     },
     {
       "type": 4,
       "id": 118163,
-      "stock": 2779
+      "stock": 2791
     },
     {
       "type": 4,
@@ -56605,7 +56615,7 @@
     {
       "type": 4,
       "id": 118192,
-      "stock": 2341
+      "stock": 2345
     },
     {
       "type": 4,
@@ -56640,7 +56650,7 @@
     {
       "type": 4,
       "id": 118252,
-      "stock": 3332
+      "stock": 3336
     },
     {
       "type": 4,
@@ -56660,7 +56670,7 @@
     {
       "type": 4,
       "id": 118343,
-      "stock": 2428
+      "stock": 2432
     },
     {
       "type": 4,
@@ -56670,7 +56680,7 @@
     {
       "type": 4,
       "id": 118403,
-      "stock": 2708
+      "stock": 2720
     },
     {
       "type": 4,
@@ -56690,7 +56700,7 @@
     {
       "type": 4,
       "id": 118492,
-      "stock": 2440
+      "stock": 2444
     },
     {
       "type": 4,
@@ -56705,7 +56715,7 @@
     {
       "type": 4,
       "id": 118523,
-      "stock": 2469
+      "stock": 2477
     },
     {
       "type": 4,
@@ -56730,7 +56740,7 @@
     {
       "type": 4,
       "id": 118554,
-      "stock": 5464
+      "stock": 5469
     },
     {
       "type": 4,
@@ -56740,7 +56750,7 @@
     {
       "type": 4,
       "id": 118582,
-      "stock": 1892
+      "stock": 1896
     },
     {
       "type": 4,
@@ -56760,7 +56770,7 @@
     {
       "type": 4,
       "id": 118612,
-      "stock": 3369
+      "stock": 3370
     },
     {
       "type": 4,
@@ -56780,7 +56790,7 @@
     {
       "type": 4,
       "id": 119012,
-      "stock": 4709
+      "stock": 4713
     },
     {
       "type": 4,
@@ -56800,7 +56810,7 @@
     {
       "type": 4,
       "id": 119072,
-      "stock": 1904
+      "stock": 1908
     },
     {
       "type": 4,
@@ -56830,7 +56840,7 @@
     {
       "type": 4,
       "id": 119104,
-      "stock": 1248
+      "stock": 1252
     },
     {
       "type": 4,
@@ -56855,12 +56865,12 @@
     {
       "type": 4,
       "id": 119221,
-      "stock": 4424
+      "stock": 4425
     },
     {
       "type": 4,
       "id": 119222,
-      "stock": 3985
+      "stock": 3989
     },
     {
       "type": 4,
@@ -56870,7 +56880,7 @@
     {
       "type": 4,
       "id": 119224,
-      "stock": 1501
+      "stock": 1506
     },
     {
       "type": 4,
@@ -56970,7 +56980,7 @@
     {
       "type": 4,
       "id": 119554,
-      "stock": 2815
+      "stock": 2816
     },
     {
       "type": 4,
@@ -56990,7 +57000,7 @@
     {
       "type": 4,
       "id": 119584,
-      "stock": 2775
+      "stock": 2776
     },
     {
       "type": 4,
@@ -57405,7 +57415,7 @@
     {
       "type": 4,
       "id": 125044,
-      "stock": 1175
+      "stock": 1177
     },
     {
       "type": 4,
@@ -57505,12 +57515,12 @@
     {
       "type": 4,
       "id": 125226,
-      "stock": 1539
+      "stock": 1541
     },
     {
       "type": 4,
       "id": 125227,
-      "stock": 5028
+      "stock": 5032
     },
     {
       "type": 4,
@@ -57925,12 +57935,12 @@
     {
       "type": 4,
       "id": 128042,
-      "stock": 1850
+      "stock": 1854
     },
     {
       "type": 4,
       "id": 128043,
-      "stock": 2841
+      "stock": 2845
     },
     {
       "type": 4,
@@ -57985,7 +57995,7 @@
     {
       "type": 4,
       "id": 128282,
-      "stock": 1676
+      "stock": 1680
     },
     {
       "type": 4,
@@ -58010,7 +58020,7 @@
     {
       "type": 4,
       "id": 128313,
-      "stock": 2015
+      "stock": 2019
     },
     {
       "type": 4,
@@ -58070,7 +58080,7 @@
     {
       "type": 4,
       "id": 129133,
-      "stock": 1991
+      "stock": 1995
     },
     {
       "type": 4,
@@ -58080,7 +58090,7 @@
     {
       "type": 4,
       "id": 129162,
-      "stock": 1773
+      "stock": 1777
     },
     {
       "type": 4,
@@ -58105,7 +58115,7 @@
     {
       "type": 4,
       "id": 129282,
-      "stock": 1930
+      "stock": 1934
     },
     {
       "type": 4,
@@ -58120,7 +58130,7 @@
     {
       "type": 4,
       "id": 129311,
-      "stock": 2735
+      "stock": 2739
     },
     {
       "type": 4,
@@ -58130,7 +58140,7 @@
     {
       "type": 4,
       "id": 129313,
-      "stock": 1404
+      "stock": 1408
     },
     {
       "type": 4,
@@ -58160,57 +58170,57 @@
     {
       "type": 4,
       "id": 140001,
-      "stock": 3495
+      "stock": 3498
     },
     {
       "type": 4,
       "id": 150001,
-      "stock": 14934
+      "stock": 14946
     },
     {
       "type": 4,
       "id": 150002,
-      "stock": 18031
+      "stock": 18093
     },
     {
       "type": 4,
       "id": 150003,
-      "stock": 25795
+      "stock": 25803
     },
     {
       "type": 4,
       "id": 150004,
-      "stock": 24503
+      "stock": 24510
     },
     {
       "type": 4,
       "id": 150005,
-      "stock": 15446
+      "stock": 15450
     },
     {
       "type": 4,
       "id": 150006,
-      "stock": 13634
+      "stock": 13642
     },
     {
       "type": 4,
       "id": 150007,
-      "stock": 13201
+      "stock": 13205
     },
     {
       "type": 4,
       "id": 150008,
-      "stock": 15352
+      "stock": 15357
     },
     {
       "type": 4,
       "id": 150009,
-      "stock": 9117
+      "stock": 9121
     },
     {
       "type": 4,
       "id": 150010,
-      "stock": 281
+      "stock": 284
     },
     {
       "type": 4,
@@ -58240,7 +58250,7 @@
     {
       "type": 4,
       "id": 11001037,
-      "stock": 379
+      "stock": 380
     },
     {
       "type": 4,
@@ -58275,12 +58285,12 @@
     {
       "type": 4,
       "id": 11004043,
-      "stock": 19
+      "stock": 20
     },
     {
       "type": 4,
       "id": 11007032,
-      "stock": 295
+      "stock": 299
     },
     {
       "type": 4,
@@ -58295,7 +58305,7 @@
     {
       "type": 4,
       "id": 11007035,
-      "stock": 528
+      "stock": 529
     },
     {
       "type": 4,
@@ -58325,17 +58335,17 @@
     {
       "type": 4,
       "id": 11007041,
-      "stock": 177
+      "stock": 178
     },
     {
       "type": 4,
       "id": 11007042,
-      "stock": 24
+      "stock": 28
     },
     {
       "type": 4,
       "id": 11007043,
-      "stock": 52
+      "stock": 60
     },
     {
       "type": 4,
@@ -58375,12 +58385,12 @@
     {
       "type": 4,
       "id": 11010039,
-      "stock": 310
+      "stock": 312
     },
     {
       "type": 4,
       "id": 11010040,
-      "stock": 344
+      "stock": 348
     },
     {
       "type": 4,
@@ -58400,7 +58410,7 @@
     {
       "type": 4,
       "id": 11013043,
-      "stock": 22
+      "stock": 30
     },
     {
       "type": 4,
@@ -58430,12 +58440,12 @@
     {
       "type": 4,
       "id": 11022034,
-      "stock": 917
+      "stock": 918
     },
     {
       "type": 4,
       "id": 11022035,
-      "stock": 1290
+      "stock": 1291
     },
     {
       "type": 4,
@@ -58450,7 +58460,7 @@
     {
       "type": 4,
       "id": 11022038,
-      "stock": 923
+      "stock": 924
     },
     {
       "type": 4,
@@ -58460,12 +58470,12 @@
     {
       "type": 4,
       "id": 11022040,
-      "stock": 735
+      "stock": 737
     },
     {
       "type": 4,
       "id": 11022041,
-      "stock": 285
+      "stock": 286
     },
     {
       "type": 4,
@@ -58505,7 +58515,7 @@
     {
       "type": 4,
       "id": 11025037,
-      "stock": 508
+      "stock": 509
     },
     {
       "type": 4,
@@ -58525,7 +58535,7 @@
     {
       "type": 4,
       "id": 11025041,
-      "stock": 347
+      "stock": 351
     },
     {
       "type": 4,
@@ -58560,7 +58570,7 @@
     {
       "type": 4,
       "id": 11034040,
-      "stock": 171
+      "stock": 172
     },
     {
       "type": 4,
@@ -58595,12 +58605,12 @@
     {
       "type": 4,
       "id": 11043041,
-      "stock": 290
+      "stock": 294
     },
     {
       "type": 4,
       "id": 11046032,
-      "stock": 1322
+      "stock": 1326
     },
     {
       "type": 4,
@@ -58620,7 +58630,7 @@
     {
       "type": 4,
       "id": 11046040,
-      "stock": 270
+      "stock": 274
     },
     {
       "type": 4,
@@ -58645,7 +58655,7 @@
     {
       "type": 4,
       "id": 11052039,
-      "stock": 382
+      "stock": 386
     },
     {
       "type": 4,
@@ -58685,7 +58695,7 @@
     {
       "type": 4,
       "id": 11055038,
-      "stock": 921
+      "stock": 922
     },
     {
       "type": 4,
@@ -58695,7 +58705,7 @@
     {
       "type": 4,
       "id": 11055040,
-      "stock": 331
+      "stock": 332
     },
     {
       "type": 4,
@@ -58705,7 +58715,7 @@
     {
       "type": 4,
       "id": 11055042,
-      "stock": 8
+      "stock": 10
     },
     {
       "type": 4,
@@ -58735,17 +58745,17 @@
     {
       "type": 4,
       "id": 11058037,
-      "stock": 869
+      "stock": 870
     },
     {
       "type": 4,
       "id": 11058038,
-      "stock": 531
+      "stock": 532
     },
     {
       "type": 4,
       "id": 11058039,
-      "stock": 245
+      "stock": 250
     },
     {
       "type": 4,
@@ -58760,7 +58770,7 @@
     {
       "type": 4,
       "id": 11058042,
-      "stock": 13
+      "stock": 14
     },
     {
       "type": 4,
@@ -58785,7 +58795,7 @@
     {
       "type": 4,
       "id": 11061036,
-      "stock": 2046
+      "stock": 2047
     },
     {
       "type": 4,
@@ -58795,7 +58805,7 @@
     {
       "type": 4,
       "id": 11061038,
-      "stock": 419
+      "stock": 423
     },
     {
       "type": 4,
@@ -58805,17 +58815,17 @@
     {
       "type": 4,
       "id": 11061040,
-      "stock": 464
+      "stock": 469
     },
     {
       "type": 4,
       "id": 11061041,
-      "stock": 464
+      "stock": 468
     },
     {
       "type": 4,
       "id": 11061042,
-      "stock": 6
+      "stock": 7
     },
     {
       "type": 4,
@@ -58840,7 +58850,7 @@
     {
       "type": 4,
       "id": 12004036,
-      "stock": 502
+      "stock": 503
     },
     {
       "type": 4,
@@ -58870,7 +58880,7 @@
     {
       "type": 4,
       "id": 12004042,
-      "stock": 210
+      "stock": 213
     },
     {
       "type": 4,
@@ -58905,7 +58915,7 @@
     {
       "type": 4,
       "id": 12013038,
-      "stock": 572
+      "stock": 573
     },
     {
       "type": 4,
@@ -58915,7 +58925,7 @@
     {
       "type": 4,
       "id": 12013040,
-      "stock": 354
+      "stock": 355
     },
     {
       "type": 4,
@@ -58925,7 +58935,7 @@
     {
       "type": 4,
       "id": 12013042,
-      "stock": 315
+      "stock": 316
     },
     {
       "type": 4,
@@ -58970,17 +58980,17 @@
     {
       "type": 4,
       "id": 12016040,
-      "stock": 275
+      "stock": 279
     },
     {
       "type": 4,
       "id": 12016041,
-      "stock": 133
+      "stock": 137
     },
     {
       "type": 4,
       "id": 12016042,
-      "stock": 279
+      "stock": 280
     },
     {
       "type": 4,
@@ -59000,7 +59010,7 @@
     {
       "type": 4,
       "id": 12019036,
-      "stock": 565
+      "stock": 566
     },
     {
       "type": 4,
@@ -59010,7 +59020,7 @@
     {
       "type": 4,
       "id": 12019038,
-      "stock": 514
+      "stock": 515
     },
     {
       "type": 4,
@@ -59025,7 +59035,7 @@
     {
       "type": 4,
       "id": 12019041,
-      "stock": 242
+      "stock": 243
     },
     {
       "type": 4,
@@ -59060,7 +59070,7 @@
     {
       "type": 4,
       "id": 12028037,
-      "stock": 501
+      "stock": 502
     },
     {
       "type": 4,
@@ -59110,7 +59120,7 @@
     {
       "type": 4,
       "id": 12031036,
-      "stock": 445
+      "stock": 449
     },
     {
       "type": 4,
@@ -59130,17 +59140,17 @@
     {
       "type": 4,
       "id": 12031040,
-      "stock": 215
+      "stock": 216
     },
     {
       "type": 4,
       "id": 12031041,
-      "stock": 74
+      "stock": 78
     },
     {
       "type": 4,
       "id": 12031042,
-      "stock": 14
+      "stock": 15
     },
     {
       "type": 4,
@@ -59150,7 +59160,7 @@
     {
       "type": 4,
       "id": 12034041,
-      "stock": 88
+      "stock": 90
     },
     {
       "type": 4,
@@ -59165,7 +59175,7 @@
     {
       "type": 4,
       "id": 12037034,
-      "stock": 575
+      "stock": 576
     },
     {
       "type": 4,
@@ -59180,7 +59190,7 @@
     {
       "type": 4,
       "id": 12037037,
-      "stock": 566
+      "stock": 568
     },
     {
       "type": 4,
@@ -59195,7 +59205,7 @@
     {
       "type": 4,
       "id": 12037040,
-      "stock": 591
+      "stock": 592
     },
     {
       "type": 4,
@@ -59220,7 +59230,7 @@
     {
       "type": 4,
       "id": 12040036,
-      "stock": 488
+      "stock": 493
     },
     {
       "type": 4,
@@ -83615,6 +83625,69 @@
       "enhancement_pt": 0,
       "rank": 0,
       "protection_flag": 1
+    },
+    {
+      "serial_id": 21823,
+      "ex_equipment_id": 4106502,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21824,
+      "ex_equipment_id": 4106502,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21825,
+      "ex_equipment_id": 4204301,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21826,
+      "ex_equipment_id": 4101351,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21827,
+      "ex_equipment_id": 4303302,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21828,
+      "ex_equipment_id": 4104303,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21829,
+      "ex_equipment_id": 4202203,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21830,
+      "ex_equipment_id": 4302101,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
+    },
+    {
+      "serial_id": 21831,
+      "ex_equipment_id": 4202512,
+      "enhancement_pt": 0,
+      "rank": 0,
+      "protection_flag": 1
     }
   ],
   "user_clan_battle_ex_equip_restriction": [],
@@ -92272,7 +92345,7 @@
       },
       {
         "talent_id": 5,
-        "total_point": 5613654
+        "total_point": 5637654
       }
     ],
     "talent_skill_last_enhanced_page_node_list": [
@@ -92665,7 +92738,7 @@
       "node_id": 146,
       "enhance_level": 1
     },
-    "princess_knight_rank_exp": 88889120
+    "princess_knight_rank_exp": 88913120
   },
   "unit_role_list": [
     {
@@ -94289,57 +94362,47 @@
       ]
     }
   ],
-  "daily_reset_time": 1796414400,
+  "daily_reset_time": 1796500800,
   "login_bonus_list": {
     "first": [],
     "normal": [
       {
         "campaign_id": 30000,
-        "total_count": 1343,
+        "total_count": 1344,
         "rap": 1,
-        "count_num": 8,
+        "count_num": 9,
         "type": "normal",
-        "reward_type": 2,
-        "reward_id": 25021,
-        "reward_count": 5000
+        "reward_type": 8,
+        "reward_id": 91002,
+        "reward_count": 80
       }
     ],
     "campaign": [
       {
         "campaign_id": 40026,
-        "total_count": 5,
+        "total_count": 6,
         "rap": 1,
-        "count_num": 5,
+        "count_num": 6,
         "type": "campaign",
         "reward_type": 2,
-        "reward_id": 25205,
-        "reward_count": 45
+        "reward_id": 25204,
+        "reward_count": 25
       },
       {
         "campaign_id": 40026,
-        "total_count": 5,
+        "total_count": 6,
         "rap": 1,
-        "count_num": 5,
+        "count_num": 6,
         "type": "campaign",
         "reward_type": 2,
-        "reward_id": 25201,
-        "reward_count": 45
+        "reward_id": 25202,
+        "reward_count": 90
       },
       {
         "campaign_id": 40026,
-        "total_count": 5,
+        "total_count": 6,
         "rap": 1,
-        "count_num": 5,
-        "type": "campaign",
-        "reward_type": 2,
-        "reward_id": 25203,
-        "reward_count": 45
-      },
-      {
-        "campaign_id": 40026,
-        "total_count": 5,
-        "rap": 1,
-        "count_num": 5,
+        "count_num": 6,
         "type": "campaign",
         "reward_type": 12,
         "reward_id": 94002,
@@ -94347,12 +94410,12 @@
       },
       {
         "campaign_id": 40026,
-        "total_count": 5,
+        "total_count": 6,
         "rap": 1,
-        "count_num": 5,
+        "count_num": 6,
         "type": "campaign",
         "reward_type": 2,
-        "reward_id": 25015,
+        "reward_id": 25011,
         "reward_count": 2500
       }
     ],
@@ -94362,7 +94425,6 @@
     "birthday": [],
     "story_read_process": []
   },
-  "receive_caravan_dice_count": 1,
   "deck_list": [
     {
       "deck_number": 1,
@@ -95055,11 +95117,11 @@
     },
     {
       "deck_number": 101,
-      "unit_id_1": 105901,
-      "unit_id_2": 129601,
-      "unit_id_3": 116001,
-      "unit_id_4": 136001,
-      "unit_id_5": 101001,
+      "unit_id_1": 105801,
+      "unit_id_2": 138201,
+      "unit_id_3": 134601,
+      "unit_id_4": 135401,
+      "unit_id_5": 101201,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -95068,11 +95130,11 @@
     },
     {
       "deck_number": 102,
-      "unit_id_1": 135101,
-      "unit_id_2": 111801,
-      "unit_id_3": 134801,
-      "unit_id_4": 138201,
-      "unit_id_5": 134601,
+      "unit_id_1": 0,
+      "unit_id_2": 0,
+      "unit_id_3": 0,
+      "unit_id_4": 0,
+      "unit_id_5": 0,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -95081,11 +95143,11 @@
     },
     {
       "deck_number": 103,
-      "unit_id_1": 135101,
-      "unit_id_2": 126401,
-      "unit_id_3": 112401,
-      "unit_id_4": 138201,
-      "unit_id_5": 134601,
+      "unit_id_1": 0,
+      "unit_id_2": 0,
+      "unit_id_3": 0,
+      "unit_id_4": 0,
+      "unit_id_5": 0,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -95094,11 +95156,11 @@
     },
     {
       "deck_number": 104,
-      "unit_id_1": 139601,
-      "unit_id_2": 137401,
-      "unit_id_3": 133501,
-      "unit_id_4": 140901,
-      "unit_id_5": 100201,
+      "unit_id_1": 0,
+      "unit_id_2": 0,
+      "unit_id_3": 0,
+      "unit_id_4": 0,
+      "unit_id_5": 0,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -96724,7 +96786,7 @@
       "exec_count": 1
     }
   ],
-  "present_count": 21,
+  "present_count": 19,
   "clan_like_count": 0,
   "dispatch_units": [
     {
@@ -96739,7 +96801,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 13341580,
+      "current_dispatch_bonus": 13746472,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -96756,7 +96818,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 12888047,
+      "current_dispatch_bonus": 13292365,
       "connect_rank": 6,
       "connect_rank_limit": 6
     },
@@ -96773,7 +96835,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 12864764,
+      "current_dispatch_bonus": 13268357,
       "connect_rank": 0,
       "connect_rank_limit": 3
     },
@@ -96790,7 +96852,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 13098058,
+      "current_dispatch_bonus": 13508967,
       "connect_rank": 9,
       "connect_rank_limit": 9
     }
@@ -96808,7 +96870,7 @@
   },
   "csc": {
     "weekly": {
-      "count": 5290,
+      "count": 6750,
       "max": 15000
     }
   },
@@ -96928,5 +96990,7 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1796388394
+  "add_present_count": 1,
+  "upper_limit_flag": true,
+  "last_modified": 1796472770
 }

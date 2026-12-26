@@ -4,7 +4,7 @@
     "user_name": "Kishi",
     "user_comment": "Kiran☆　｜　Discord：kishi4824",
     "team_level": 399,
-    "user_stamina": 137,
+    "user_stamina": 287,
     "max_stamina": 457,
     "team_exp": 1475125,
     "favorite_unit_id": 101201,
@@ -92304,8 +92304,8 @@
     5151,
     5152
   ],
-  "can_free_gacha": 0,
-  "can_campaign_gacha": 0,
+  "can_free_gacha": 1,
+  "can_campaign_gacha": 1,
   "can_guarantee_gacha": 1,
   "guarantee_gacha_counter_list": [
     {
@@ -100279,11 +100279,63 @@
       ]
     }
   ],
-  "daily_reset_time": 1798228800,
+  "daily_reset_time": 1798315200,
   "login_bonus_list": {
     "first": [],
-    "normal": [],
-    "campaign": [],
+    "normal": [
+      {
+        "campaign_id": 30000,
+        "total_count": 1429,
+        "rap": 1,
+        "count_num": 4,
+        "type": "normal",
+        "reward_type": 8,
+        "reward_id": 91002,
+        "reward_count": 50
+      }
+    ],
+    "campaign": [
+      {
+        "campaign_id": 40026,
+        "total_count": 10,
+        "rap": 1,
+        "count_num": 10,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25204,
+        "reward_count": 25
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 10,
+        "rap": 1,
+        "count_num": 10,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25202,
+        "reward_count": 90
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 10,
+        "rap": 1,
+        "count_num": 10,
+        "type": "campaign",
+        "reward_type": 12,
+        "reward_id": 94002,
+        "reward_count": 25000000
+      },
+      {
+        "campaign_id": 40026,
+        "total_count": 10,
+        "rap": 1,
+        "count_num": 10,
+        "type": "campaign",
+        "reward_type": 2,
+        "reward_id": 25015,
+        "reward_count": 2500
+      }
+    ],
     "lottery": [],
     "adv": [],
     "countdown": [],
@@ -100308,9 +100360,9 @@
       "deck_number": 2,
       "unit_id_1": 105201,
       "unit_id_2": 139201,
-      "unit_id_3": 113401,
-      "unit_id_4": 101201,
-      "unit_id_5": 100201,
+      "unit_id_3": 105901,
+      "unit_id_4": 105501,
+      "unit_id_5": 134001,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -106204,6 +106256,16 @@
       "tab_name": "PvP2"
     }
   ],
+  "receive_labyrinth_passport_count": 2,
+  "silent_reward_list": [
+    {
+      "id": 23004,
+      "type": 2,
+      "count": 10,
+      "stock": 20,
+      "received": 10
+    }
+  ],
   "mre_story_list": [
     {
       "mre_id": 30001,
@@ -106530,8 +106592,8 @@
       "exec_count": 1
     }
   ],
-  "present_count": 101,
-  "clan_like_count": 1,
+  "present_count": 108,
+  "clan_like_count": 0,
   "dispatch_units": [
     {
       "unit_id": 135201,
@@ -106545,7 +106607,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 58854707,
+      "current_dispatch_bonus": 59078278,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -106559,7 +106621,7 @@
       "dispatch_count": 7,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 53135336,
+      "current_dispatch_bonus": 53363871,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -106573,7 +106635,7 @@
       "dispatch_count": 7,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 15610313,
+      "current_dispatch_bonus": 15839327,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -106590,7 +106652,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 21784975,
+      "current_dispatch_bonus": 22029924,
       "connect_rank": 15,
       "connect_rank_limit": 15
     }
@@ -106619,7 +106681,7 @@
       "music_id": 484
     }
   ],
-  "today_start_level": 398,
+  "today_start_level": 399,
   "bank_bought": 1,
   "ddn": 30,
   "cbm": 1907388000,
@@ -106722,7 +106784,7 @@
       "unit_id": 139401,
       "position": 2,
       "support_start_time": 1796440011,
-      "friend_support_reward": 500000
+      "friend_support_reward": 1000000
     }
   ],
   "wac_start_time": 1644868800,
@@ -106733,5 +106795,7 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1798218215
+  "add_present_count": 1,
+  "upper_limit_flag": true,
+  "last_modified": 1798272010
 }

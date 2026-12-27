@@ -4,7 +4,7 @@
     "user_name": "Kishi",
     "user_comment": "Kiran☆　｜　Discord：kishi4824",
     "team_level": 400,
-    "user_stamina": 91,
+    "user_stamina": 269,
     "max_stamina": 458,
     "team_exp": 1480833,
     "favorite_unit_id": 101201,
@@ -22,7 +22,7 @@
     "paid_jewel": 0
   },
   "user_gold": {
-    "gold_id_free": 919523636,
+    "gold_id_free": 898873636,
     "gold_id_pay": 0
   },
   "user_gold_bank_info": {
@@ -45804,7 +45804,7 @@
     {
       "type": 2,
       "id": 23004,
-      "stock": 20
+      "stock": 30
     },
     {
       "type": 2,
@@ -45849,7 +45849,7 @@
     {
       "type": 2,
       "id": 25102,
-      "stock": 250
+      "stock": 50
     },
     {
       "type": 2,
@@ -49169,7 +49169,7 @@
     {
       "type": 2,
       "id": 90005,
-      "stock": 20787
+      "stock": 20806
     },
     {
       "type": 2,
@@ -49204,7 +49204,7 @@
     {
       "type": 2,
       "id": 90012,
-      "stock": 220
+      "stock": 30
     },
     {
       "type": 2,
@@ -49289,7 +49289,7 @@
     {
       "type": 2,
       "id": 99013,
-      "stock": 98
+      "stock": 99
     },
     {
       "type": 2,
@@ -92620,18 +92620,18 @@
     5152
   ],
   "can_free_gacha": 1,
-  "can_campaign_gacha": 1,
+  "can_campaign_gacha": 0,
   "can_guarantee_gacha": 1,
   "guarantee_gacha_counter_list": [
     {
-      "gacha_id": "70176",
-      "remain_exec_count": 3
+      "gacha_id": "70177",
+      "remain_exec_count": 1
     }
   ],
   "gacha_point_info_list": [
     {
       "exchange_id": 483,
-      "current_point": 30,
+      "current_point": 40,
       "max_point": 200
     }
   ],
@@ -99061,6 +99061,10 @@
         "enhance_level": 5
       },
       {
+        "node_id": 940,
+        "enhance_level": 1
+      },
+      {
         "node_id": 941,
         "enhance_level": 5
       },
@@ -99079,17 +99083,13 @@
       {
         "node_id": 947,
         "enhance_level": 5
-      },
-      {
-        "node_id": 940,
-        "enhance_level": 1
       }
     ],
     "team_skill_latest_node": {
       "node_id": 143,
       "enhance_level": 1
     },
-    "princess_knight_rank_exp": 88402620
+    "princess_knight_rank_exp": 88627620
   },
   "unit_role_list": [
     {
@@ -100608,18 +100608,7 @@
   "daily_reset_time": 1798401600,
   "login_bonus_list": {
     "first": [],
-    "normal": [
-      {
-        "campaign_id": 30000,
-        "total_count": 1430,
-        "rap": 1,
-        "count_num": 5,
-        "type": "normal",
-        "reward_type": 2,
-        "reward_id": 25013,
-        "reward_count": 10000
-      }
-    ],
+    "normal": [],
     "campaign": [],
     "lottery": [],
     "adv": [],
@@ -106541,15 +106530,6 @@
       "tab_name": "PvP2"
     }
   ],
-  "silent_reward_list": [
-    {
-      "id": 23004,
-      "type": 2,
-      "count": 10,
-      "stock": 30,
-      "received": 10
-    }
-  ],
   "mre_story_list": [
     {
       "mre_id": 30001,
@@ -106876,7 +106856,7 @@
       "exec_count": 1
     }
   ],
-  "present_count": 103,
+  "present_count": 111,
   "clan_like_count": 0,
   "dispatch_units": [
     {
@@ -106891,7 +106871,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 59259129,
+      "current_dispatch_bonus": 59525812,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -106905,7 +106885,7 @@
       "dispatch_count": 7,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 53548737,
+      "current_dispatch_bonus": 53821340,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -106919,7 +106899,7 @@
       "dispatch_count": 7,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 16024580,
+      "current_dispatch_bonus": 16297754,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -106936,7 +106916,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 22228068,
+      "current_dispatch_bonus": 22520251,
       "connect_rank": 15,
       "connect_rank_limit": 15
     }
@@ -107079,7 +107059,5 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "add_present_count": 1,
-  "upper_limit_flag": true,
-  "last_modified": 1798315527
+  "last_modified": 1798379691
 }

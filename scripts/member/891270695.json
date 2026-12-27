@@ -4,7 +4,7 @@
     "user_name": "iCrest",
     "user_comment": "よろしくお願いします。",
     "team_level": 400,
-    "user_stamina": 282,
+    "user_stamina": 365,
     "max_stamina": 458,
     "team_exp": 1480833,
     "favorite_unit_id": 131801,
@@ -18,11 +18,11 @@
   },
   "user_jewel": {
     "jewel": 0,
-    "free_jewel": 173483,
+    "free_jewel": 165983,
     "paid_jewel": 0
   },
   "user_gold": {
-    "gold_id_free": 949238518,
+    "gold_id_free": 909238518,
     "gold_id_pay": 0
   },
   "user_gold_bank_info": {
@@ -38421,6 +38421,101 @@
       "favorite_flag": 0
     },
     {
+      "id": 141901,
+      "unit_rarity": 3,
+      "battle_rarity": 0,
+      "unit_level": 1,
+      "promotion_level": 1,
+      "connect_rank": 0,
+      "connect_rank_limit": 3,
+      "exceed_stage": 0,
+      "unit_exp": 0,
+      "union_burst": [
+        {
+          "skill_id": 1419001,
+          "skill_level": 1,
+          "is_revolution_skill": false
+        }
+      ],
+      "main_skill": [],
+      "ex_skill": [],
+      "free_skill": [],
+      "equip_slot": [
+        {
+          "id": 101251,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101251,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101371,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101521,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101581,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        },
+        {
+          "id": 101581,
+          "is_slot": 0,
+          "enhancement_level": 0,
+          "enhancement_pt": 0
+        }
+      ],
+      "unique_equip_slot": [],
+      "ex_equip_slot": [
+        {
+          "slot": 1,
+          "serial_id": 0
+        },
+        {
+          "slot": 2,
+          "serial_id": 0
+        },
+        {
+          "slot": 3,
+          "serial_id": 0
+        }
+      ],
+      "cb_ex_equip_slot": [
+        {
+          "slot": 1,
+          "serial_id": 0
+        },
+        {
+          "slot": 2,
+          "serial_id": 0
+        },
+        {
+          "slot": 3,
+          "serial_id": 0
+        }
+      ],
+      "skin_data": {
+        "icon_skin_id": 0,
+        "sd_skin_id": 0,
+        "still_skin_id": 0,
+        "motion_id": 0
+      },
+      "favorite_flag": 0
+    },
+    {
       "id": 142001,
       "unit_rarity": 3,
       "battle_rarity": 0,
@@ -43447,6 +43542,11 @@
       "love_level": 8
     },
     {
+      "chara_id": 1419,
+      "chara_love": 0,
+      "love_level": 1
+    },
+    {
       "chara_id": 1420,
       "chara_love": 0,
       "love_level": 1
@@ -43656,12 +43756,12 @@
     {
       "type": 2,
       "id": 23004,
-      "stock": 190
+      "stock": 200
     },
     {
       "type": 2,
       "id": 24001,
-      "stock": 14
+      "stock": 4
     },
     {
       "type": 2,
@@ -43681,7 +43781,7 @@
     {
       "type": 2,
       "id": 25013,
-      "stock": 225561
+      "stock": 240561
     },
     {
       "type": 2,
@@ -43696,12 +43796,12 @@
     {
       "type": 2,
       "id": 25021,
-      "stock": 194269
+      "stock": 25847
     },
     {
       "type": 2,
       "id": 25101,
-      "stock": 3
+      "stock": 1
     },
     {
       "type": 2,
@@ -45137,6 +45237,11 @@
       "type": 2,
       "id": 31413,
       "stock": 10
+    },
+    {
+      "type": 2,
+      "id": 31419,
+      "stock": 200
     },
     {
       "type": 2,
@@ -46946,7 +47051,7 @@
     {
       "type": 2,
       "id": 90005,
-      "stock": 17039
+      "stock": 17279
     },
     {
       "type": 2,
@@ -46981,7 +47086,7 @@
     {
       "type": 2,
       "id": 90012,
-      "stock": 208
+      "stock": 78
     },
     {
       "type": 2,
@@ -47061,7 +47166,7 @@
     {
       "type": 2,
       "id": 99009,
-      "stock": 78
+      "stock": 79
     },
     {
       "type": 2,
@@ -86267,18 +86372,18 @@
     5152
   ],
   "can_free_gacha": 1,
-  "can_campaign_gacha": 1,
+  "can_campaign_gacha": 0,
   "can_guarantee_gacha": 1,
   "guarantee_gacha_counter_list": [
     {
-      "gacha_id": "70176",
-      "remain_exec_count": 3
+      "gacha_id": "70177",
+      "remain_exec_count": 1
     }
   ],
   "gacha_point_info_list": [
     {
       "exchange_id": 483,
-      "current_point": 30,
+      "current_point": 40,
       "max_point": 200
     }
   ],
@@ -94442,13 +94547,29 @@
       {
         "node_id": 944,
         "enhance_level": 3
+      },
+      {
+        "node_id": 939,
+        "enhance_level": 5
+      },
+      {
+        "node_id": 942,
+        "enhance_level": 1
+      },
+      {
+        "node_id": 945,
+        "enhance_level": 5
+      },
+      {
+        "node_id": 948,
+        "enhance_level": 5
       }
     ],
     "team_skill_latest_node": {
       "node_id": 144,
       "enhance_level": 1
     },
-    "princess_knight_rank_exp": 87110620
+    "princess_knight_rank_exp": 87470620
   },
   "unit_role_list": [
     {
@@ -96075,18 +96196,7 @@
   "daily_reset_time": 1798401600,
   "login_bonus_list": {
     "first": [],
-    "normal": [
-      {
-        "campaign_id": 30000,
-        "total_count": 1375,
-        "rap": 1,
-        "count_num": 10,
-        "type": "normal",
-        "reward_type": 2,
-        "reward_id": 24001,
-        "reward_count": 1
-      }
-    ],
+    "normal": [],
     "campaign": [],
     "lottery": [],
     "adv": [],
@@ -96094,7 +96204,6 @@
     "birthday": [],
     "story_read_process": []
   },
-  "receive_caravan_dice_count": 1,
   "deck_list": [
     {
       "deck_number": 1,
@@ -97809,15 +97918,7 @@
       "tab_name": "Preset"
     }
   ],
-  "silent_reward_list": [
-    {
-      "id": 23004,
-      "type": 2,
-      "count": 10,
-      "stock": 200,
-      "received": 10
-    }
-  ],
+  "receive_labyrinth_passport_count": 2,
   "mre_story_list": [
     {
       "mre_id": 30001,
@@ -98209,7 +98310,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 276367475,
+      "current_dispatch_bonus": 276494303,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -98225,7 +98326,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 321079209,
+      "current_dispatch_bonus": 321221967,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -98242,7 +98343,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 30563773,
+      "current_dispatch_bonus": 30701537,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -98256,7 +98357,7 @@
       "dispatch_count": 2,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 22021263,
+      "current_dispatch_bonus": 22143742,
       "connect_rank": 15,
       "connect_rank_limit": 15
     }
@@ -98394,5 +98495,5 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1798336468
+  "last_modified": 1798366108
 }

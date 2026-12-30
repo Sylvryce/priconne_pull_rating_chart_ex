@@ -14,7 +14,7 @@
       "emblem_id": 10502003,
       "ex_value": 0
     },
-    "stamina_full_recovery_time": 1798566355
+    "stamina_full_recovery_time": 1798595020
   },
   "user_jewel": {
     "jewel": 0,
@@ -26,7 +26,7 @@
     "gold_id_pay": 0
   },
   "user_gold_bank_info": {
-    "bank_gold": 2936991470,
+    "bank_gold": 2975991470,
     "highest_bank_gold": 8703643473
   },
   "unit_list": [
@@ -48269,7 +48269,7 @@
     {
       "type": 2,
       "id": 20002,
-      "stock": 435
+      "stock": 443
     },
     {
       "type": 2,
@@ -48279,12 +48279,12 @@
     {
       "type": 2,
       "id": 20004,
-      "stock": 212192
+      "stock": 212492
     },
     {
       "type": 2,
       "id": 20005,
-      "stock": 74894
+      "stock": 75074
     },
     {
       "type": 2,
@@ -48319,7 +48319,7 @@
     {
       "type": 2,
       "id": 23001,
-      "stock": 129006
+      "stock": 129010
     },
     {
       "type": 2,
@@ -51534,7 +51534,7 @@
     {
       "type": 2,
       "id": 90007,
-      "stock": 8180475
+      "stock": 8181585
     },
     {
       "type": 2,
@@ -51644,7 +51644,7 @@
     {
       "type": 2,
       "id": 99013,
-      "stock": 69
+      "stock": 68
     },
     {
       "type": 2,
@@ -95675,7 +95675,7 @@
     5152
   ],
   "can_free_gacha": 1,
-  "can_campaign_gacha": 0,
+  "can_campaign_gacha": 1,
   "can_guarantee_gacha": 1,
   "guarantee_gacha_counter_list": [
     {
@@ -105557,10 +105557,21 @@
       ]
     }
   ],
-  "daily_reset_time": 1798574400,
+  "daily_reset_time": 1798660800,
   "login_bonus_list": {
     "first": [],
-    "normal": [],
+    "normal": [
+      {
+        "campaign_id": 30000,
+        "total_count": 1187,
+        "rap": 1,
+        "count_num": 2,
+        "type": "normal",
+        "reward_type": 2,
+        "reward_id": 25012,
+        "reward_count": 10000
+      }
+    ],
     "campaign": [],
     "lottery": [],
     "adv": [],
@@ -105568,6 +105579,7 @@
     "birthday": [],
     "story_read_process": []
   },
+  "receive_caravan_dice_count": 1,
   "deck_list": [
     {
       "deck_number": 1,
@@ -113117,6 +113129,15 @@
     }
   ],
   "user_my_party_tab": [],
+  "silent_reward_list": [
+    {
+      "id": 23004,
+      "type": 2,
+      "count": 10,
+      "stock": 10,
+      "received": 10
+    }
+  ],
   "mre_story_list": [
     {
       "mre_id": 30001,
@@ -113498,7 +113519,7 @@
       "exec_count": 1
     }
   ],
-  "present_count": 62,
+  "present_count": 63,
   "clan_like_count": 0,
   "dispatch_units": [
     {
@@ -113511,7 +113532,7 @@
       "dispatch_count": 14,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 42773010,
+      "current_dispatch_bonus": 42894073,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -113528,7 +113549,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 57776814,
+      "current_dispatch_bonus": 57902827,
       "connect_rank": 15,
       "connect_rank_limit": 15
     }
@@ -113666,5 +113687,5 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1798566358
+  "last_modified": 1798595024
 }

@@ -4,7 +4,7 @@
     "user_name": "Dracox",
     "user_comment": "Dracox＃2126　EX　Global　player",
     "team_level": 400,
-    "user_stamina": 47,
+    "user_stamina": 134,
     "max_stamina": 458,
     "team_exp": 1480833,
     "favorite_unit_id": 137901,
@@ -18,11 +18,11 @@
   },
   "user_jewel": {
     "jewel": 0,
-    "free_jewel": 115846,
+    "free_jewel": 115946,
     "paid_jewel": 0
   },
   "user_gold": {
-    "gold_id_free": 991388287,
+    "gold_id_free": 993201787,
     "gold_id_pay": 0
   },
   "user_gold_bank_info": {
@@ -8478,7 +8478,33 @@
         },
         {
           "slot": 2,
-          "serial_id": 24167
+          "serial_id": 29812,
+          "sub_status": [
+            {
+              "slot_number": 1,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 2,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 3,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            },
+            {
+              "slot_number": 4,
+              "status": 12,
+              "step": 5,
+              "is_lock": 1
+            }
+          ]
         },
         {
           "slot": 3,
@@ -33385,33 +33411,7 @@
       "ex_equip_slot": [
         {
           "slot": 1,
-          "serial_id": 9349,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 13,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 13,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 13,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 13,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 0
         },
         {
           "slot": 2,
@@ -34544,33 +34544,7 @@
         },
         {
           "slot": 2,
-          "serial_id": 29812,
-          "sub_status": [
-            {
-              "slot_number": 1,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 2,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 3,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            },
-            {
-              "slot_number": 4,
-              "status": 12,
-              "step": 5,
-              "is_lock": 1
-            }
-          ]
+          "serial_id": 24167
         },
         {
           "slot": 3,
@@ -44550,12 +44524,12 @@
     {
       "type": 2,
       "id": 20002,
-      "stock": 2270
+      "stock": 2410
     },
     {
       "type": 2,
       "id": 20003,
-      "stock": 365
+      "stock": 384
     },
     {
       "type": 2,
@@ -44590,17 +44564,17 @@
     {
       "type": 2,
       "id": 22001,
-      "stock": 47
+      "stock": 50
     },
     {
       "type": 2,
       "id": 22002,
-      "stock": 74
+      "stock": 78
     },
     {
       "type": 2,
       "id": 22003,
-      "stock": 3789
+      "stock": 3791
     },
     {
       "type": 2,
@@ -44611,6 +44585,11 @@
       "type": 2,
       "id": 23002,
       "stock": 2354
+    },
+    {
+      "type": 2,
+      "id": 23003,
+      "stock": 100
     },
     {
       "type": 2,
@@ -48150,7 +48129,7 @@
     {
       "type": 2,
       "id": 90002,
-      "stock": 4307624
+      "stock": 4308714
     },
     {
       "type": 2,
@@ -48175,7 +48154,7 @@
     {
       "type": 2,
       "id": 90007,
-      "stock": 11128725
+      "stock": 11129725
     },
     {
       "type": 2,
@@ -92426,7 +92405,7 @@
       "rank_threshold_unit_num": 20
     },
     "talent_quest": {
-      "daily_clear_limit_count": 10,
+      "daily_clear_limit_count": 15,
       "recovery_max_count": 1,
       "recovery_cost": 50
     },
@@ -92458,8 +92437,6 @@
   },
   "max_storage_num": 200,
   "campaign_list": [
-    3251,
-    3252,
     3283,
     3732,
     3733,
@@ -92483,7 +92460,6 @@
     3752,
     3753,
     3754,
-    3755,
     3758,
     3759,
     3760,
@@ -92498,6 +92474,8 @@
     3769,
     3770,
     3772,
+    3773,
+    3774,
     5049,
     5050,
     5051,
@@ -92511,8 +92489,8 @@
     5151,
     5152
   ],
-  "can_free_gacha": 0,
-  "can_campaign_gacha": 0,
+  "can_free_gacha": 1,
+  "can_campaign_gacha": 1,
   "can_guarantee_gacha": 1,
   "guarantee_gacha_counter_list": [
     {
@@ -97489,10 +97467,6 @@
     "last_login_schedule_id": 1057,
     "max_cleared_ex_quest_id": 72570780
   },
-  "drj": {
-    "start_time": 1798081200,
-    "end_time": 1798729199
-  },
   "user_my_quest": [
     {
       "tab_number": 1,
@@ -101982,17 +101956,85 @@
       ]
     }
   ],
-  "daily_reset_time": 1798747200,
+  "daily_reset_time": 1798833600,
   "login_bonus_list": {
     "first": [],
-    "normal": [],
+    "normal": [
+      {
+        "campaign_id": 30000,
+        "total_count": 1357,
+        "rap": 1,
+        "count_num": 7,
+        "type": "normal",
+        "reward_type": 2,
+        "reward_id": 25014,
+        "reward_count": 10000
+      }
+    ],
     "campaign": [],
-    "lottery": [],
-    "adv": [],
+    "lottery": [
+      {
+        "campaign_id": 60008,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "lottery",
+        "reward_type": 8,
+        "reward_id": 91002,
+        "reward_count": 200,
+        "lottery_type": 2
+      },
+      {
+        "campaign_id": 60008,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "lottery",
+        "reward_type": 2,
+        "reward_id": 23001,
+        "reward_count": 5,
+        "lottery_type": 2
+      },
+      {
+        "campaign_id": 60008,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "lottery",
+        "reward_type": 2,
+        "reward_id": 20004,
+        "reward_count": 10,
+        "lottery_type": 2
+      },
+      {
+        "campaign_id": 60008,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "lottery",
+        "reward_type": 12,
+        "reward_id": 94002,
+        "reward_count": 100000,
+        "lottery_type": 2
+      }
+    ],
+    "adv": [
+      {
+        "campaign_id": 70022,
+        "total_count": 1,
+        "rap": 1,
+        "count_num": 1,
+        "type": "adv",
+        "reward_type": 8,
+        "reward_id": 91002,
+        "reward_count": 1000
+      }
+    ],
     "countdown": [],
     "birthday": [],
     "story_read_process": []
   },
+  "receive_caravan_dice_count": 1,
   "deck_list": [
     {
       "deck_number": 1,
@@ -102009,11 +102051,11 @@
     },
     {
       "deck_number": 2,
-      "unit_id_1": 111701,
-      "unit_id_2": 139201,
-      "unit_id_3": 109401,
-      "unit_id_4": 113401,
-      "unit_id_5": 106901,
+      "unit_id_1": 108901,
+      "unit_id_2": 106501,
+      "unit_id_3": 103301,
+      "unit_id_4": 110301,
+      "unit_id_5": 132001,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -102257,10 +102299,10 @@
     {
       "deck_number": 25,
       "unit_id_1": 105201,
-      "unit_id_2": 103001,
-      "unit_id_3": 109401,
-      "unit_id_4": 109301,
-      "unit_id_5": 132001,
+      "unit_id_2": 100501,
+      "unit_id_3": 123301,
+      "unit_id_4": 103001,
+      "unit_id_5": 106901,
       "general_property_1": null,
       "general_property_2": null,
       "general_property_3": null,
@@ -108109,96 +108151,96 @@
     {
       "tab_number": 3,
       "party_number": 13,
-      "party_label_type": 3,
-      "party_name": "パーティ13",
+      "party_label_type": 0,
+      "party_name": "xmisora",
       "unit_list": [
         {
-          "unit_id": 100501,
+          "unit_id": 108901,
           "battle_rarity": 0,
           "ex_equip_slot": [
             {
               "slot": 1,
-              "serial_id": 29038
+              "serial_id": 891
             },
             {
               "slot": 2,
-              "serial_id": 22069
+              "serial_id": 10638
             },
             {
               "slot": 3,
-              "serial_id": 24674
+              "serial_id": 25623
             }
           ]
         },
         {
-          "unit_id": 111701,
-          "battle_rarity": 5,
+          "unit_id": 106501,
+          "battle_rarity": 0,
           "ex_equip_slot": [
             {
               "slot": 1,
-              "serial_id": 9349
+              "serial_id": 3659
             },
             {
               "slot": 2,
-              "serial_id": 13308
+              "serial_id": 1050
             },
             {
               "slot": 3,
-              "serial_id": 20742
+              "serial_id": 23834
             }
           ]
         },
         {
-          "unit_id": 139201,
-          "battle_rarity": 5,
+          "unit_id": 103301,
+          "battle_rarity": 0,
           "ex_equip_slot": [
             {
               "slot": 1,
-              "serial_id": 22070
+              "serial_id": 29287
             },
             {
               "slot": 2,
-              "serial_id": 13748
+              "serial_id": 28417
             },
             {
               "slot": 3,
-              "serial_id": 25714
+              "serial_id": 23527
             }
           ]
         },
         {
-          "unit_id": 112201,
-          "battle_rarity": 5,
+          "unit_id": 110301,
+          "battle_rarity": 0,
           "ex_equip_slot": [
             {
               "slot": 1,
-              "serial_id": 16145
+              "serial_id": 14559
             },
             {
               "slot": 2,
-              "serial_id": 4312
+              "serial_id": 10065
             },
             {
               "slot": 3,
-              "serial_id": 19757
+              "serial_id": 29588
             }
           ]
         },
         {
-          "unit_id": 136001,
-          "battle_rarity": 5,
+          "unit_id": 132001,
+          "battle_rarity": 0,
           "ex_equip_slot": [
             {
               "slot": 1,
-              "serial_id": 6642
+              "serial_id": 0
             },
             {
               "slot": 2,
-              "serial_id": 18525
+              "serial_id": 0
             },
             {
               "slot": 3,
-              "serial_id": 25715
+              "serial_id": 23831
             }
           ]
         }
@@ -109427,6 +109469,15 @@
       "tab_name": "CB"
     }
   ],
+  "silent_reward_list": [
+    {
+      "id": 23004,
+      "type": 2,
+      "count": 10,
+      "stock": 10,
+      "received": 10
+    }
+  ],
   "mre_story_list": [
     {
       "mre_id": 30001,
@@ -109828,8 +109879,8 @@
       "exec_count": 1
     }
   ],
-  "present_count": 62,
-  "clan_like_count": 1,
+  "present_count": 68,
+  "clan_like_count": 0,
   "dispatch_units": [
     {
       "unit_id": 130101,
@@ -109843,7 +109894,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 243028450,
+      "current_dispatch_bonus": 243162610,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -109859,7 +109910,7 @@
       "unique_equipped_list": [
         1
       ],
-      "current_dispatch_bonus": 126548494,
+      "current_dispatch_bonus": 126682363,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -109873,7 +109924,7 @@
       "dispatch_count": 5,
       "dispatch_status": 1,
       "unique_equipped_list": [],
-      "current_dispatch_bonus": 49018013,
+      "current_dispatch_bonus": 49149879,
       "connect_rank": 15,
       "connect_rank_limit": 15
     },
@@ -109890,7 +109941,7 @@
         1,
         1
       ],
-      "current_dispatch_bonus": 23805122,
+      "current_dispatch_bonus": 23954710,
       "connect_rank": 6,
       "connect_rank_limit": 6
     }
@@ -110078,5 +110129,5 @@
     "wave_answer_time": 20,
     "wave_interval_time": 1
   },
-  "last_modified": 1798727786
+  "last_modified": 1798758976
 }
